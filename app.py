@@ -238,6 +238,17 @@ with st.sidebar:
     st.divider()
     st.caption("Powered by TiDB Serverless & DeepSeek")
 
+# === [新增] 移动端登录引导 (仅在未登录时显示) ===
+if not student_id:
+    with st.container(border=True):
+        st.markdown("""
+        #### 📱 手机端用户请注意
+        **你的云端错题本功能已就绪！** 请点击页面左上角的 **`>`** 箭头（或汉堡菜单）展开侧边栏，输入学号登录。
+        """)
+    st.warning("👈 提示：电脑端用户请直接在左侧登录")
+# ==========================================
+
+
 # 数据加载
 all_articles = load_articles()
 total_count = len(all_articles)
@@ -446,4 +457,5 @@ with tab2:
             st.success(f"✅ 成功识别 {len(vocab_list)} 个生词")
             # 省略推荐展示逻辑以节省空间，功能同 V4.9
         else:
+
             st.warning("请输入内容")

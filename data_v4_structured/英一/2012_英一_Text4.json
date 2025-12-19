@@ -1,0 +1,69 @@
+{
+  "year": "2012",
+  "type": "英语一",
+  "text_number": "Text 4",
+  "title": "The Rise and Influence of Public-Sector Unions",
+  "content": "If the trade unionist Jimmy Hoffa were alive today, he would probably represent civil servants. When Hoffa’s Teamsters were in their prime in 1960, only one in ten American government workers belonged to a union; now 36% do. In 2009 the number of unionists in America’s public sector passed that of their fellow members in the private sector. In Britain, more than half of public-sector workers but only about 15% of private-sector ones are unionized.\n\nThere are three reasons for the public-sector unions’ thriving. First, they can shut things down without suffering much in the way of consequences. Second, they are mostly bright and well-educated. A quarter of America’s public-sector workers have a university degree. Third, they now dominate left-of-centre politics. Some of their ties go back a long way. Britain’s Labor Party, as its name implies, has long been associated with trade unionism. Its current leader, Ed Miliband, owes his position to votes from public-sector unions.\n\nAt the state level their influence can be even more fearsome. Mark Baldassare of the Public Policy Institute of California points out that much of the state’s budget is patrolled by unions. The teachers’ unions keep an eye on schools, the CCPOA on prisons and a variety of labor groups on health care.\n\nIn many rich countries average wages in the state sector are higher than in the private one. But the real gains come in benefits and work practices. Politicians have repeatedly “backloaded” public-sector pay deals, keeping the pay increases modest but adding to holidays and especially pensions that are already generous.\n\nReform has been vigorously opposed, perhaps most notoriously in education, where charter schools, academies and merit pay all faced drawn-out battles. Even though there is plenty of evidence that the quality of the teachers is the most important variable, teachers’ unions have fought against getting rid of bad ones and promoting good ones.\n\nAs the cost to everyone else has become clearer, politicians have begun to clamp down. In Wisconsin the unions have rallied thousands of supporters against Scott Walker, the hardline Republican governor. But many within the public sector suffer under the current system, too.\n\nJohn Donahue at Harvard’s Kennedy School points out that the norms of culture in Western civil services suit those who want to stay put but is bad for high achievers. The only American public-sector workers who earn well above $250,000 a year are university sports coaches and the president of the United States. Bankers’ fat pay packets have attracted much criticism, but a public-sector system that does not reward high achievers may be a much bigger problem for America.",
+  "questions": [
+    {
+      "id": "21",
+      "question_text": "It can be learned from the first paragraph that",
+      "options": [
+        "A. Teamsters still have a large body of members.",
+        "B. Jimmy Hoffa used to work as a civil servant.",
+        "C. unions have enlarged their public-sector membership.",
+        "D. the government has improved its relationship with unionists."
+      ],
+      "correct_answer": "C",
+      "explanation": "第一段指出，1960年只有10%的美国政府工作人员属于工会，而现在有36%；2009年公共部门工会成员数量超过了私营部门。这些数据表明工会的公共部门成员数量显著增加，因此C选项正确。A、B、D选项在文中均未提及或与内容不符。"
+    },
+    {
+      "id": "22",
+      "question_text": "Which of the following is true of Paragraph 2?",
+      "options": [
+        "A. Public-sector unions are prudent in taking actions.",
+        "B. Education is required for public-sector union membership.",
+        "C. Labor Party has long been fighting against public-sector unions.",
+        "D. Public-sector unions seldom get in trouble for their actions."
+      ],
+      "correct_answer": "D",
+      "explanation": "第二段列举了公共部门工会繁荣的三个原因，其中第一个原因是“they can shut things down without suffering much in the way of consequences”，即他们可以停工而不会承受太多后果，这意味着他们很少因行动而惹上麻烦，因此D选项正确。A、B、C选项与段落内容不符或未提及。"
+    },
+    {
+      "id": "23",
+      "question_text": "It can be learned from Paragraph 4 that the income in the state sector is",
+      "options": [
+        "A. illegally secured.",
+        "B. indirectly augmented.",
+        "C. excessively increased.",
+        "D. fairly adjusted."
+      ],
+      "correct_answer": "B",
+      "explanation": "第四段提到，公共部门的平均工资高于私营部门，但真正的收益来自福利和工作实践，政客们通过“backloaded”方式，即保持工资适度增长但增加假期和养老金，间接提高了收入。因此，收入是间接增加的，B选项正确。A、C、D选项与段落内容不符。"
+    },
+    {
+      "id": "24",
+      "question_text": "The example of the unions in Wisconsin shows that unions",
+      "options": [
+        "A. often run against the current political system.",
+        "B. can change people’s political attitudes.",
+        "C. may be a barrier to public-sector reforms.",
+        "D. are dominant in the government."
+      ],
+      "correct_answer": "C",
+      "explanation": "第五段提到改革遭到强烈反对，第六段以威斯康星州为例，说明工会集结支持者反对州长的改革措施，这体现了工会可能成为公共部门改革的障碍，因此C选项正确。A、B、D选项在文中未直接支持或与例子不符。"
+    },
+    {
+      "id": "25",
+      "question_text": "John Donahue’s attitude towards the public-sector system is one of",
+      "options": [
+        "A. disapproval.",
+        "B. appreciation.",
+        "C. tolerance.",
+        "D. indifference."
+      ],
+      "correct_answer": "A",
+      "explanation": "最后一段中，John Donahue指出西方公务员文化规范适合那些安于现状的人，但对高成就者不利，并强调不奖励高成就者的公共部门系统可能是美国更大的问题。这表达了对该系统的批评和不赞同，因此A选项正确。B、C、D选项与他的态度不符。"
+    }
+  ]
+}

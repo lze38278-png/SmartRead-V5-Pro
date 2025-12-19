@@ -1,0 +1,8 @@
+streamlit
+nltk
+scikit-learn
+deep-translator
+pandas
+sqlalchemy
+pymysql
+cryptography

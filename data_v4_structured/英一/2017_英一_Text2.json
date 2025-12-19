@@ -1,0 +1,69 @@
+{
+  "year": "2017",
+  "type": "英语一",
+  "text_number": "Text 2",
+  "title": "Astronomy and Culture: The Conflict over Mauna Kea",
+  "content": "\"The ancient Hawaiians were astronomers,\" wrote Queen Liliuokalani, Hawaii’s last reigning monarch, in 1897. Star watchers were among the most esteemed members of Hawaiian society. Sadly, all is not well with astronomy in Hawaii today. Protests have erupted over construction of the Thirty Meter Telescope (TMT), a giant observatory that promises to revolutionize humanity’s view of the cosmos. At issue is the TMT’s planned location on Mauna Kea, a dormant volcano worshiped by some Hawaiians as the piko, that connects the Hawaiian Islands to the heavens. But Mauna Kea is also home to some of the world’s most powerful telescopes. Rested in the Pacific Ocean, Mauna Kea’s peak rises above the bulk of our planet’s dense atmosphere, where conditions allow telescopes to obtain images of unsurpassed clarity. Opposition to telescopes on Mauna Kea is nothing new. A small but vocal group of Hawaiians and environmentalists have long viewed their presence as disrespect for sacred land and a painful reminder of the occupation of what was once a sovereign nation. Some blame for the current controversy belongs to astronomers. In their eagerness to build bigger telescopes, they forgot that science is not the only way of understanding the world. They did not always prioritize the protection of Mauna Kea’s fragile ecosystems or its holiness to the island’s inhabitants. Hawaiian culture is not a relic of the past; it is a living culture undergoing a renaissance today. Yet science has a cultural history, too, with roots going back to the dawn of civilization. The same curiosity to find what lies beyond the horizon that first brought early Polynesians to Hawaii’s shores inspires astronomers today to explore the heavens. Calls to disassemble all telescopes on Mauna Kea or to ban future development there ignore the reality that astronomy and Hawaiian culture both seek to answer big questions about who we are, where we come from and where we are going. Perhaps that is why we explore the starry skies, as if answering a primal calling to know ourselves and our true ancestral homes. The astronomy community is making compromises to change its use of Mauna Kea. The TMT site was chosen to minimize the telescope’s visibility around the island and to avoid archaeological and environmental impact. To limit the number of telescopes on Mauna Kea, old ones will be removed at the end of their lifetimes and their sites returned to a natural state. There is no reason why everyone cannot be welcomed on Mauna Kea to embrace their cultural heritage and to study the stars.",
+  "questions": [
+    {
+      "id": "21",
+      "question_text": "Queen Liliuokalani’s remark in Paragraph 1 indicates",
+      "options": [
+        "her conservative view on the historical role of astronomy.",
+        "the importance of astronomy in ancient Hawaiian society.",
+        "the regrettable decline of astronomy in ancient times.",
+        "her appreciation of star watchers’ feats in her time."
+      ],
+      "correct_answer": "B",
+      "explanation": "第一段中，夏威夷末代女王引用“古代夏威夷人是天文学家”并指出观星者是社会中最受尊敬的成员，这直接说明了天文学在古代夏威夷社会的重要性，而非她对天文学历史的保守看法、对古代天文学衰落的遗憾或对她时代观星者成就的欣赏。"
+    },
+    {
+      "id": "22",
+      "question_text": "Mauna Kea is deemed as an ideal astronomical site due to",
+      "options": [
+        "its geographical features.",
+        "its protective surroundings.",
+        "its religious implications.",
+        "its existing infrastructure."
+      ],
+      "correct_answer": "A",
+      "explanation": "第二段提到，莫纳克亚山位于太平洋，其山峰高耸于地球稠密大气层之上，这种地理特征使得望远镜能获得无与伦比的清晰图像，因此它被视为理想的天文观测点。选项中的宗教含义（虽在文中提及）并非其被视为理想天文地点的原因，而保护性环境和现有基础设施则未在文中强调。"
+    },
+    {
+      "id": "23",
+      "question_text": "The construction of the TMT is opposed by some locals partly because",
+      "options": [
+        "it may risk ruining their intellectual life.",
+        "it reminds them of a humiliating history.",
+        "their culture will lose a chance of revival.",
+        "they fear losing control of Mauna Kea."
+      ],
+      "correct_answer": "B",
+      "explanation": "第三段指出，反对者将望远镜的存在视为对神圣土地的不尊重，并痛苦地提醒着夏威夷曾是一个主权国家但被占领的历史。因此，部分当地人反对TMT建设是因为它让他们想起了这段屈辱的历史，而非担心破坏智力生活、文化复兴机会或失去对莫纳克亚山的控制。"
+    },
+    {
+      "id": "24",
+      "question_text": "It can be inferred from Paragraph 5 that progress in today’s astronomy",
+      "options": [
+        "is fulfilling the dreams of ancient Hawaiians.",
+        "helps spread Hawaiian culture across the world.",
+        "may uncover the origin of Hawaiian culture.",
+        "will eventually soften Hawaiians’ hostility."
+      ],
+      "correct_answer": "A",
+      "explanation": "第五段提到，早期波利尼西亚人探索地平线的好奇心促使他们来到夏威夷，而同样的好奇心今天激励着天文学家探索天空。这表明现代天文学的进步正在实现古代夏威夷人探索未知的梦想，而非帮助传播夏威夷文化、揭示其文化起源或最终软化夏威夷人的敌意。"
+    },
+    {
+      "id": "25",
+      "question_text": "The author’s attitude toward choosing Mauna Kea as the TMT site is one of",
+      "options": [
+        "severe criticism.",
+        "passive acceptance.",
+        "slight hesitancy.",
+        "full approval."
+      ],
+      "correct_answer": "D",
+      "explanation": "全文最后一段指出，天文学界正在做出妥协，如最小化望远镜可见性、避免考古和环境影响、移除旧望远镜以恢复自然状态，并强调每个人都可以在莫纳克亚山拥抱文化遗产和研究星星。这体现了作者对选择莫纳克亚山作为TMT地点的完全赞同态度，而非严厉批评、被动接受或轻微犹豫。"
+    }
+  ]
+}

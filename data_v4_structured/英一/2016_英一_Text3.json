@@ -1,0 +1,69 @@
+{
+  "year": "2016",
+  "type": "英语一",
+  "text_number": "Text 3",
+  "title": "The Monetary Value of Corporate Social Responsibility",
+  "content": "“There is one and only one social responsibility of business,” wrote Milton Friedman, a Nobel prize-winning economist, “That is, to use its resources and engage in activities designed to increase its profits.” But even if you accept Friedman’s premise and regard corporate social responsibility (CSR) policies as a waste of shareholders’ money, things may not be absolutely clear-cut. New research suggests that CSR may create monetary value for companies – at least when they are prosecuted for corruption.\nThe largest firms in America and Britain together spend more than $15 billion a year on CSR, according to an estimate by EPG, a consulting firm. This could add value to their businesses in three ways. First, consumers may take CSR spending as a “signal” that a company’s products are of high quality. Second, customers may be willing to buy a company’s products as an indirect way to donate to the good causes it helps. And third, through a more diffuse “halo effect,” whereby its good deeds earn it greater consideration from consumers and others.\nPrevious studies on CSR have had trouble differentiating these effects because consumers can be affected by all three. A recent study attempts to separate them by looking at bribery prosecutions under America’s Foreign Corrupt Practices Act (FCPA). It argues that since prosecutors do not consume a company’s products as part of their investigations, they could be influenced only by the halo effect.\nThe study found that, among prosecuted firms, those with the most comprehensive CSR programmes tended to get more lenient penalties. Their analysis ruled out the possibility that it was firms’ political influence, rather than their CSR stand, that accounted for the leniency: Companies that contributed more to political campaigns did not receive lower fines.\nIn all, the study concludes that whereas prosecutors should only evaluate a case based on its merits, they do seem to be influenced by a company’s record in CSR. “We estimate that either eliminating a substantial labour-rights concern, such as child labour, or increasing corporate giving by about 20% results in fines that generally are 40% lower than the typical punishment for bribing foreign officials,” says one researcher.\nResearchers admit that their study does not answer the question of how much businesses ought to spend on CSR. Nor does it reveal how much companies are banking on the halo effect, rather than the other possible benefits, when they decide their do-gooding policies. But at least they have demonstrated that when companies get into trouble with the law, evidence of good character can win them a less costly punishment.",
+  "questions": [
+    {
+      "id": "21",
+      "question_text": "The author views Milton Friedman’s statement about CSR with",
+      "options": [
+        "A. tolerance.",
+        "B. skepticism.",
+        "C. approval.",
+        "D. uncertainty."
+      ],
+      "correct_answer": "B",
+      "explanation": "作者在首段先引用了弗里德曼的观点，但随后用“But”转折，指出新研究表明CSR可能创造货币价值，这表明作者对弗里德曼的观点持怀疑态度，而非赞同或容忍。"
+    },
+    {
+      "id": "22",
+      "question_text": "According to Paragraph 2, CSR helps a company by",
+      "options": [
+        "A. guarding it against malpractices.",
+        "B. protecting it from being defamed.",
+        "C. winning trust from consumers.",
+        "D. raising the quality of its products."
+      ],
+      "correct_answer": "C",
+      "explanation": "第二段指出CSR通过三种方式增加企业价值，包括消费者将CSR支出视为产品质量高的“信号”、愿意购买产品以间接捐赠、以及通过“光环效应”获得更多考虑，这些都涉及赢得消费者信任，而非直接防止不当行为、保护声誉或提高产品质量。"
+    },
+    {
+      "id": "23",
+      "question_text": "The expression “more lenient” (Para.4) is closest in meaning to",
+      "options": [
+        "A. less controversial.",
+        "B. more effective.",
+        "C. more lasting.",
+        "D. less severe."
+      ],
+      "explanation": "第四段提到，在被起诉的公司中，CSR项目最全面的公司往往获得“more lenient penalties”，结合上下文关于罚款减少的讨论，可知“lenient”意为“更宽松的”或“更轻微的”，因此“less severe”（更不严厉）是最接近的同义表达。",
+      "correct_answer": "D"
+    },
+    {
+      "id": "24",
+      "question_text": "When prosecutors evaluate a case, a company’s CSR record",
+      "options": [
+        "A. has an impact on their decision.",
+        "B. comes across as reliable evidence.",
+        "C. increases the chance of being penalized.",
+        "D. constitutes part of the investigation."
+      ],
+      "correct_answer": "A",
+      "explanation": "第五段明确指出，尽管检察官应仅基于案件本身是非曲直来评估，但他们似乎受到公司CSR记录的影响，并举例说明CSR如何导致罚款降低，这表明CSR记录对检察官的决定有影响，而非作为可靠证据、增加处罚几率或构成调查的一部分。"
+    },
+    {
+      "id": "25",
+      "question_text": "Which of the following is true of CSR, according to the last paragraph?",
+      "options": [
+        "A. Its negative effects on businesses are often overlooked.",
+        "B. The necessary amount of companies’ spending on it is unknown.",
+        "C. Companies’ financial capacity for it has been overestimated.",
+        "D. It has brought much benefit to the banking industry."
+      ],
+      "correct_answer": "B",
+      "explanation": "最后一段首句指出，研究未回答企业应在CSR上花费多少的问题，这与选项B“公司在CSR上的必要支出金额未知”一致。其他选项：A未提及负面效应被忽视；C未提及财务能力被高估；D“银行业”是无关信息，文中未特指银行业受益。"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "year": "2023",
+  "type": "英语一",
+  "text_number": "Text 2",
+  "title": "Regulating Short-Term Rentals in New England's Housing Crisis",
+  "content": "Communities throughout New England have been attempting to regulate short-term rentals since sites like Airbnb took off in the 2010s. Now, with record-high home prices and historically low inventory, there’s an increased urgency in such regulation, particularly among those who worry that developers will come in and buy up swaths of housing to flip for a fortune on the short-term rental market. In New Hampshire, where the rental vacancy rate has dropped below 1 percent, housing advocates fear unchecked short-term rentals will put further pressure on an already strained market. The state Legislature recently voted against a bill that would’ve made it illegal for towns to create legislation restricting short-term rentals. “We are at a crisis level on the supply of rental housing,” said Nick Taylor, executive director of the Workforce Housing Coalition of the Greater Seacoast. Without enough affordable housing in southern New Hampshire towns, “employers are having a hard time attracting employees, and workers are having a hard time finding a place to live,” Taylor said. However, short-term rentals also provide housing for tourists, pointed out Ryan Castle, CEO of a local association of realtors. “A lot of workers are servicing the tourist industry, and the tourism industry is serviced by those people coming in short term,” Castle said, “and so it’s a cyclical effect.” Short-term rentals themselves are not the crux of the issue, said Keren Hom, an expert on affordable housing policy. “I think individuals being able to rent out their second home is a good thing. If it’s their vacation home anyway, and it’s just empty, why can’t you make money off it?” Hom said. Issues arise, however, when developers attempt to create large-scale short-term rental facilities—de facto hotels—to bypass taxes and regulations. “I think the question is, shouldn’t a developer who’s really building a hotel, but disguising it as not a hotel, be treated and taxed and regulated like a hotel?” Hom said. At the end of 2018, Governor Charlie Baker of Massachusetts signed a bill to rein in those potential investor-buyers. The bill requires every rental host to register with the state, mandates they carry insurance, and opens the potential for local taxes on top of a new state levy. Boston took things even further, requiring renters to register with the city’s Inspectional Services Department. Hom said similar registration requirements could benefit struggling cities and towns, but “if we want to make a change in the housing market, the main one is we have to build a lot more.”",
+  "questions": [
+    {
+      "id": "26",
+      "question_text": "Which of the following is true of New England?",
+      "options": [
+        "A. Its housing supply is at a very low level.",
+        "B. Its communities are in need of funding.",
+        "C. Its rental vacancy rate is going up slowly.",
+        "D. Its home prices are under strict control."
+      ],
+      "correct_answer": "A",
+      "explanation": "文章第一段提到新英格兰地区房价创历史新高，住房库存处于历史低位，说明住房供应非常紧张。选项A与此相符。"
+    },
+    {
+      "id": "27",
+      "question_text": "The bill mentioned in Paragraph 2 was intended to",
+      "options": [
+        "A. curb short-term rental speculation.",
+        "B. ensure the supply of cheap housing.",
+        "C. punish illegal dealings in housing.",
+        "D. allow a free short-term rental market."
+      ],
+      "correct_answer": "D",
+      "explanation": "第二段提到该法案旨在禁止城镇制定限制短期租赁的立法，即允许短期租赁市场自由发展，因此选项D正确。"
+    },
+    {
+      "id": "28",
+      "question_text": "Compared with Castle, Taylor is more likely to support",
+      "options": [
+        "A. further investment in local tourism.",
+        "B. an increase in affordable housing.",
+        "C. strict management of real estate agents.",
+        "D. a favorable policy for short-term workers."
+      ],
+      "correct_answer": "B",
+      "explanation": "Taylor强调可负担住房短缺导致雇主难招人、工人难找房，因此他更可能支持增加可负担住房。Castle则关注短期租赁对旅游业的支持，两人侧重点不同。"
+    },
+    {
+      "id": "29",
+      "question_text": "What does Hom emphasize in Paragraph 5?",
+      "options": [
+        "A. The urgency to upgrade short-term rental facilities.",
+        "B. The efficient operation of the local housing market.",
+        "C. The necessity to stop developers from evading taxes.",
+        "D. The proper procedures for renting out spare houses."
+      ],
+      "correct_answer": "C",
+      "explanation": "第五段中Hom指出问题在于开发商大规模经营短期租赁设施以避税和规避监管，强调应像对待酒店一样对其征税和监管，因此选项C正确。"
+    },
+    {
+      "id": "30",
+      "question_text": "Hom holds that imposing registration requirements is",
+      "options": [
+        "A. an irrational decision.",
+        "B. an unfeasible proposal.",
+        "C. an unnecessary measure.",
+        "D. an inadequate solution."
+      ],
+      "correct_answer": "D",
+      "explanation": "文章最后一段Hom认为注册要求可能有益，但根本解决住房市场问题需要大量新建住房，暗示注册要求本身是不足的解决方案。"
+    }
+  ]
+}

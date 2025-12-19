@@ -1,0 +1,69 @@
+{
+  "year": "2015",
+  "type": "英语一",
+  "text_number": "Text 1",
+  "title": "The Future of European Monarchies: Lessons from Spain",
+  "content": "King Juan Carlos of Spain once insisted “kings don’t abdicate, they die in their sleep.” But embarrassing scandals and the popularity of the republican left in the recent Euro-elections have forced him to eat his words and stand down. So, does the Spanish crisis suggest that monarchy is seeing its last days? Does that mean the writing is on the wall for all European royals, with their magnificent uniforms and majestic lifestyles? The Spanish case provides arguments both for and against monarchy. When public opinion is particularly polarised, as it was following the end of the Franco regime, monarchs can rise above “mere” politics and “embody” a spirit of national unity. It is this apparent transcendence of politics that explains monarchs’ continuing popularity as heads of state. And so, the Middle East excepted, Europe is the most monarch-infested region in the world, with 10 kingdoms (not counting Vatican city and Andorra). But unlike their absolutist counterparts in the Gulf and Asia, most royal families have survived because they allow voters to avoid the difficult search for a non-controversial but respected public figure. Even so, kings and queens undoubtedly have a downside. Symbolic of national unity as they claim to be, their very history – and sometimes the way they behave today – embodies outdated and indefensible privileges and inequalities. At a time when Thomas Piketty and other economists are warning of rising inequality and the increasing power of inherited wealth, it is bizarre that wealthy aristocratic families should still be the symbolic heart of modern democratic states. The most successful monarchies strive to abandon or hide their old aristocratic ways. Princes and princesses have day-jobs and ride bicycles, not horses (or helicopters). Even so, these are wealthy families who party with the international 1%, and media intrusiveness makes it increasingly difficult to maintain the right image. While Europe’s monarchies will no doubt be smart enough to survive for some time to come, it is the British royals who have most to fear from the Spanish example. It is only the Queen who has preserved the monarchy’s reputation with her rather ordinary (if well-heeled) granny style. The danger will come with Charles, who has both an expensive taste of lifestyle and a pretty hierarchical view of the world. He has failed to understand that monarchies have largely survived because they provide a service –as non-controversial and non-political heads of state. Charles ought to know that as English history shows, it is kings, not republicans, who are the monarchy’s worst enemies.",
+  "questions": [
+    {
+      "id": "21",
+      "question_text": "According to the first two paragraphs, King Juan Carlos of Spain",
+      "options": [
+        "A. eased his relationship with his rivals.",
+        "B. used to enjoy high public support.",
+        "C. was unpopular among European royals.",
+        "D. ended his reign in embarrassment."
+      ],
+      "correct_answer": "D",
+      "explanation": "根据第一段，西班牙国王胡安·卡洛斯曾坚持“国王不退位，他们在睡梦中死去”，但尴尬的丑闻和共和左翼在最近欧洲选举中的受欢迎迫使他食言并退位，这对应选项D“在尴尬中结束了他的统治”。"
+    },
+    {
+      "id": "22",
+      "question_text": "Monarchs are kept as heads of state in Europe mostly",
+      "options": [
+        "A. to give voters more public figures to look up to.",
+        "B. to achieve a balance between tradition and reality.",
+        "C. owing to their undoubted and respectable status.",
+        "D. due to their everlasting political embodiment."
+      ],
+      "correct_answer": "C",
+      "explanation": "根据第三段，欧洲君主作为国家元首持续受欢迎，是因为他们超越政治，体现国家统一精神，并允许选民避免寻找无争议但受尊敬的公众人物的困难，这对应选项C“由于他们无可置疑和受尊敬的地位”。"
+    },
+    {
+      "id": "23",
+      "question_text": "Which of the following is shown to be odd, according to Paragraph 4?",
+      "options": [
+        "A. Aristocrats’ excessive reliance on inherited wealth.",
+        "B. The role of the nobility in modern democracies.",
+        "C. The simple lifestyle of the aristocratic families.",
+        "D. The nobility’s adherence to their privileges."
+      ],
+      "correct_answer": "B",
+      "explanation": "第四段提到，在托马斯·皮凯蒂等经济学家警告不平等加剧和继承财富权力增强的时代，富裕的贵族家庭仍然是现代民主国家的象征核心是“奇怪的”，这对应选项B“贵族在现代民主中的角色”。"
+    },
+    {
+      "id": "24",
+      "question_text": "The British royals “have most to fear” because Charles",
+      "options": [
+        "A. fails to adapt himself to his future role.",
+        "B. fails to change his lifestyle as advised.",
+        "C. takes republicans as his potential allies.",
+        "D. takes a tough line on political issues."
+      ],
+      "correct_answer": "A",
+      "explanation": "根据最后一段，查尔斯未能理解君主制之所以存活，是因为他们提供无争议和非政治的国家元首服务，这表明他未能适应未来角色，对应选项A。"
+    },
+    {
+      "id": "25",
+      "question_text": "Which of the following is the best title of the text?",
+      "options": [
+        "A. Carlos, Glory and Disgrace Combined",
+        "B. Charles, Anxious to Succeed to the Throne",
+        "C. Carlos, a Lesson for All European Monarchs",
+        "D. Charles, Slow to React to the Coming Threats"
+      ],
+      "correct_answer": "C",
+      "explanation": "文章以西班牙国王胡安·卡洛斯的退位为例，讨论欧洲君主制的未来，并指出英国王室最应从中吸取教训，因此最佳标题是选项C“卡洛斯，所有欧洲君主的教训”。"
+    }
+  ]
+}

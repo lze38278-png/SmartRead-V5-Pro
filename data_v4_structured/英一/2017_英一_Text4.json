@@ -1,0 +1,69 @@
+{
+  "year": "2017",
+  "type": "英语一",
+  "text_number": "Text 4",
+  "title": "The Supreme Court's Ruling on Corruption and Official Favoritism",
+  "content": "In a rare unanimous ruling, the US Supreme Court has overturned the corruption conviction of a former Virginia governor, Robert McDonnell. But it did so while holding its nose at the ethics of his conduct, which included accepting gifts such as a Rolex watch and a Ferrari automobile from a company seeking access to government.\nThe high court’s decision said the judge in Mr. McDonnell’s trial failed to tell a jury that it must look only at his “official acts,” or the former governor’s decisions on “specific” and “unsettled” issues related to his duties.\nMerely helping a gift-giver gain access to other officials, unless done with clear intent to pressure those officials, is not corruption, the justices found.\nThe court did suggest that accepting favors in return for opening doors is “distasteful” and “nasty.” But under anti-bribery laws, proof must be made of concrete benefits, such as approval of a contract or regulation. Simply arranging a meeting, making a phone call, or hosting an event is not an “official act”.\nThe court’s ruling is legally sound in defining a kind of favoritism that is not criminal. Elected leaders must be allowed to help supporters deal with bureaucratic problems without fear of prosecution for bribery. “The basic compact underlying representative government,” wrote Chief Justice John Roberts for the court, “assumes that public officials will hear from their constituents and act on their concerns.”\nBut the ruling reinforces the need for citizens and their elected representatives, not the courts, to ensure equality of access to government. Officials must not be allowed to play favorites in providing information or in arranging meetings simply because an individual or group provides a campaign donation or a personal gift. This type of integrity requires well-enforced laws in government transparency, such as records of official meetings, rules on lobbying, and information about each elected leader’s source of wealth.\nFavoritism in official access can fan public perceptions of corruption. But it is not always corruption. Rather officials must avoid double standards, or different types of access for average people and the wealthy. If connections can be bought, a basic premise of democratic society – that all are equal in treatment by government – is undermined. Good governance rests on an understanding of the inherent worth of each individual.\nThe court’s ruling is a step forward in the struggle against both corruption and official favoritism.",
+  "questions": [
+    {
+      "id": "21",
+      "question_text": "The underlined sentence (Para.1) most probably shows that the court",
+      "options": [
+        "avoided defining the extent of McDonnell’s duties.",
+        "made no compromise in convicting McDonnell.",
+        "was contemptuous of McDonnell’s conduct.",
+        "refused to comment on McDonnell’s ethics."
+      ],
+      "correct_answer": "C",
+      "explanation": "划线句子“holding its nose at the ethics of his conduct”是习语，表示对某事物感到厌恶或轻蔑。结合上下文，法院虽然推翻了定罪，但对McDonnell接受礼物的行为在道德上持否定态度，因此选项C“对McDonnell的行为表示轻蔑”最符合。"
+    },
+    {
+      "id": "22",
+      "question_text": "According to Paragraph 4, an official act is deemed corruptive only if it involves",
+      "options": [
+        "leaking secrets intentionally.",
+        "sizable gains in the form of gifts.",
+        "concrete returns for gift-givers.",
+        "breaking contracts officially."
+      ],
+      "correct_answer": "C",
+      "explanation": "第四段明确指出，根据反贿赂法，必须证明存在具体利益（concrete benefits），如批准合同或法规，才构成腐败。仅仅安排会议或打电话不算“官方行为”。因此，只有涉及给送礼者具体回报的行为才被视为腐败，选项C正确。"
+    },
+    {
+      "id": "23",
+      "question_text": "The court’s ruling is based on the assumption that public officials are",
+      "options": [
+        "justified in addressing the needs of their constituents.",
+        "qualified to deal independently with bureaucratic issues.",
+        "allowed to focus on the concerns of their supporters.",
+        "exempt from conviction on the charge of favoritism."
+      ],
+      "correct_answer": "A",
+      "explanation": "第五段引用首席大法官Roberts的话，指出代议制政府的基本契约假设公职人员会听取选民意见并回应其关切。这支持了法院的裁决，即允许官员帮助支持者处理官僚问题而不必担心被起诉贿赂。因此，裁决基于公职人员有正当理由回应选民需求的假设，选项A正确。"
+    },
+    {
+      "id": "24",
+      "question_text": "Well-enforced laws in government transparency are needed to",
+      "options": [
+        "awaken the conscience of officials.",
+        "guarantee fair play in official access.",
+        "allow for certain kinds of lobbying.",
+        "inspire hopes in average people."
+      ],
+      "correct_answer": "B",
+      "explanation": "第六段强调，需要严格执行政府透明度的法律（如会议记录、游说规则、财富来源信息）来确保官员不因捐赠或礼物而偏袒，从而保证政府接触的公平性。因此，这些法律旨在保障官方接触的公平竞争，选项B正确。"
+    },
+    {
+      "id": "25",
+      "question_text": "The author’s attitude toward the court’s ruling is",
+      "options": [
+        "sarcastic.",
+        "tolerant.",
+        "skeptical.",
+        "supportive."
+      ],
+      "correct_answer": "D",
+      "explanation": "文章最后一段总结道：“法院的裁决是在打击腐败和官方偏袒的斗争中向前迈出的一步。”这表明作者对裁决持支持态度，认为它是积极的进展。全文客观分析裁决的法律依据和社会意义，没有讽刺、容忍或怀疑的语调，因此选项D正确。"
+    }
+  ]
+}

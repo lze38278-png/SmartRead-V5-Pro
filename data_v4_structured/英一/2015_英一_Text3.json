@@ -1,0 +1,69 @@
+{
+  "year": "2015",
+  "type": "英语一",
+  "text_number": "Text 3",
+  "title": "Science Joins Push to Screen Statistics in Papers",
+  "content": "The journal Science is adding an extra round of statistical checks to its peer-review process, editor-in-chief Marcia McNutt announced today. The policy follows similar efforts from other journals, after widespread concern that basic mistakes in data analysis are contributing to the irreproducibility of many published research findings. “Readers must have confidence in the conclusions published in our journal,” writes McNutt in an editorial. Working with the American Statistical Association, the journal has appointed seven experts to a statistics board of reviewing editors (SBoRE). Manuscripts will be flagged up for additional scrutiny by the journal’s internal editors, or by its existing Board of Reviewing Editors or by outside peer reviewers. The SBoRE panel will then find external statisticians to review these manuscripts. Asked whether any particular papers had impelled the change, McNutt said: “The creation of the ‘statistics board’ was motivated by concerns broadly with the application of statistics and data analysis in scientific research and is part of Science’s overall drive to increase reproducibility in the research we publish.” Giovanni Parmigiani, a biostatistician at the Harvard School of Public Health, a member of the SBoRE group, says he expects the board to “play primarily an advisory role.” He agreed to join because he “found the foresight behind the establishment of the SBoRE to be novel, unique and likely to have a lasting impact. This impact will not only be through the publications in Science itself, but hopefully through a larger group of publishing places that may want to model their approach after Science.” John Ioannidis, a physician who studies research methodology, says that the policy is “a most welcome step forward” and “long overdue”. “Most journals are weak in statistical review, and this damages the quality of what they publish. I think that, for the majority of scientific papers nowadays, statistical review is more essential than expert review,” he says, but he noted that biomedical journals such as Annals of Internal Medicine, the Journal of the American Medical Association and The Lancet pay strong attention to statistical review. Professional scientists are expected to know how to analyse data, but statistical errors are alarmingly common in published research, according to David Vaux, a cell biologist. Researchers should improve their standards, he wrote in 2012, but journals should also take a tougher line, “engaging reviewers who are statistically literate and editors who can verify the process”. Vaux says that Science’s idea to pass some papers to statisticians “has some merit, but a weakness is that it relies on the board of reviewing editors to identify ‘the papers that need scrutiny’ in the first place”.",
+  "questions": [
+    {
+      "id": "21",
+      "question_text": "It can be learned from Paragraph 1 that",
+      "options": [
+        "Science intends to simplify its peer-review process.",
+        "journals are strengthening their statistical checks.",
+        "few journals are blamed for mistakes in data analysis.",
+        "lack of data analysis is common in research projects."
+      ],
+      "correct_answer": "B",
+      "explanation": "第一段提到《科学》杂志和其他期刊都在加强统计审查，以应对数据分析错误导致研究不可复现的问题，因此B选项正确。"
+    },
+    {
+      "id": "22",
+      "question_text": "The phrase “flagged up” (Para. 2) is the closest in meaning to",
+      "options": [
+        "found.",
+        "revised.",
+        "marked.",
+        "stored."
+      ],
+      "correct_answer": "C",
+      "explanation": "在上下文中，“flagged up”指手稿被标记出来以供额外审查，因此“marked”（标记）是最接近的意思。"
+    },
+    {
+      "id": "23",
+      "question_text": "Giovanni Parmigiani believes that the establishment of the SBoRE may",
+      "options": [
+        "pose a threat to all its peers.",
+        "meet with strong opposition.",
+        "increase Science’s circulation.",
+        "set an example for other journals."
+      ],
+      "correct_answer": "D",
+      "explanation": "Parmigiani提到SBoRE的影响不仅限于《科学》杂志，还希望其他出版机构效仿，因此D选项正确。"
+    },
+    {
+      "id": "24",
+      "question_text": "David Vaux holds that what Science is doing now",
+      "options": [
+        "adds to researchers’ workload.",
+        "diminishes the role of reviewers.",
+        "has room for further improvement.",
+        "is to fail in the foreseeable future."
+      ],
+      "correct_answer": "C",
+      "explanation": "Vaux认为《科学》杂志的做法有优点，但弱点在于依赖编辑委员会识别需要审查的论文，因此还有改进空间，C选项正确。"
+    },
+    {
+      "id": "25",
+      "question_text": "Which of the following is the best title of the text?",
+      "options": [
+        "Science Joins Push to Screen Statistics in Papers",
+        "Professional Statisticians Deserve More Respect",
+        "Data Analysis Finds Its Way onto Editors’ Desks",
+        "Statisticians Are Coming Back with Science"
+      ],
+      "correct_answer": "A",
+      "explanation": "文章主要讲述《科学》杂志加入其他期刊的行列，加强对论文中统计数据的审查，A选项最全面地概括了文章主旨。"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "year": "2018",
+  "type": "英语一",
+  "text_number": "Text 2",
+  "title": "Young Americans' Critical Approach to News on Social Media",
+  "content": "A new survey by Harvard University finds more than two-thirds of young Americans disapprove of President Trump’s use of Twitter. The implication is that Millennials prefer news from the White House to be filtered through other sources, not a president’s social media platform. Most Americans rely on social media to check daily headlines. Yet as distrust has risen toward all media, people may be starting to beef up their media literacy skills. Such a trend is badly needed. During the 2016 presidential campaign, nearly a quarter of web content shared by Twitter users in the politically critical state of Michigan was fake news, according to the University of Oxford. And a survey conducted for BuzzFeed News found 44 percent of Facebook users rarely or never trust news from the media giant. Young people who are digital natives are indeed becoming more skillful at separating fact from fiction in cyberspace. A Knight Foundation focus-group survey of young people between ages 14 and 24 found they use “distributed trust” to verify stories. They cross-check sources and prefer news from different perspectives – especially those that are open about any bias. “Many young people assume a great deal of personal responsibility for educating themselves and actively seeking out opposing viewpoints,” the survey concluded. Such active research can have another effect. A 2014 survey conducted in Australia, Britain, and the United States by the University of Wisconsin-Madison found that young people’s reliance on social media led to greater political engagement. Social media allows users to experience news events more intimately and immediately while also permitting them to re-share news as a projection of their values and interests. This forces users to be more conscious of their role in passing along information. A survey by Barna research group found the top reason given by Americans for the fake news phenomenon is “reader error,” more so than made-up stories or factual mistakes in reporting. About a third say the problem of fake news lies in “misinterpretation or exaggeration of actual news” via social media. In other words, the choice to share news on social media may be the heart of the issue. “This indicates there is a real personal responsibility in counteracting this problem,” says Roxanne Stone, editor in chief at Barna Group. So when young people are critical of an over-tweeting president, they reveal a mental discipline in thinking skills – and in their choices on when to share on social media.",
+  "questions": [
+    {
+      "id": "21",
+      "question_text": "According to Paragraphs 1 and 2, many young Americans cast doubts on",
+      "options": [
+        "the justification of the news-filtering practice.",
+        "people’s preference for social media platforms.",
+        "the administration’s ability to handle information.",
+        "social media as a reliable source of news."
+      ],
+      "correct_answer": "D",
+      "explanation": "第一段提到年轻人不赞成特朗普使用推特，暗示他们更喜欢白宫新闻通过其他来源过滤，而非总统的社交媒体平台。第二段指出大多数美国人依赖社交媒体获取头条新闻，但44%的Facebook用户很少或从不信任该平台的新闻。综合这两段，年轻人质疑的是社交媒体作为可靠新闻来源的可信度。"
+    },
+    {
+      "id": "22",
+      "question_text": "The phrase “beef up” (Line 2, Para. 2) is closest in meaning to",
+      "options": [
+        "sharpen.",
+        "define.",
+        "boast.",
+        "share."
+      ],
+      "correct_answer": "A",
+      "explanation": "“beef up”在上下文中意为“加强”或“提升”。第二段提到随着对所有媒体的不信任上升，人们可能开始加强他们的媒体素养技能。选项A“sharpen”有“提高、加强”的意思，最符合语境。"
+    },
+    {
+      "id": "23",
+      "question_text": "According to the Knight Foundation survey, young people",
+      "options": [
+        "tend to voice their opinions in cyberspace.",
+        "verify news by referring to diverse sources.",
+        "have a strong sense of responsibility.",
+        "like to exchange views on “distributed trust”."
+      ],
+      "correct_answer": "B",
+      "explanation": "第三段明确指出，Knight Foundation的调查发现年轻人使用“分布式信任”来验证新闻，他们交叉检查来源并偏好来自不同视角的新闻。这直接对应选项B“通过参考多样来源来验证新闻”。"
+    },
+    {
+      "id": "24",
+      "question_text": "The Barna survey found that a main cause for the fake news problem is",
+      "options": [
+        "readers’ outdated values.",
+        "journalists’ biased reporting.",
+        "readers’ misinterpretation.",
+        "journalists’ made-up stories."
+      ],
+      "correct_answer": "C",
+      "explanation": "第五段提到，Barna调查发现美国人认为假新闻现象的主要原因是“读者错误”，超过编造故事或报道中的事实错误。约三分之一的人认为问题在于通过社交媒体“误解或夸大实际新闻”。因此，主要原因是读者的误解。"
+    },
+    {
+      "id": "25",
+      "question_text": "Which of the following would be the best title for the text?",
+      "options": [
+        "A Rise in Critical Skills for Sharing News Online.",
+        "A Counteraction Against the Over-tweeting Trend.",
+        "The Accumulation of Mutual Trust on Social Media.",
+        "The Platforms for Projection of Personal Interests."
+      ],
+      "correct_answer": "A",
+      "explanation": "文章主要讨论年轻人如何通过提高媒体素养和批判性思维来应对社交媒体上的新闻，包括验证来源、承担个人责任以及在分享新闻时更加谨慎。选项A“在线分享新闻的批判性技能提升”最全面地概括了文章主题。"
+    }
+  ]
+}

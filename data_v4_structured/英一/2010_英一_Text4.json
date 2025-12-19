@@ -1,0 +1,69 @@
+{
+  "year": "2010",
+  "type": "英语一",
+  "text_number": "Text 4",
+  "title": "Bankers vs. Accounting Standard-Setters",
+  "content": "Bankers have been blaming themselves for their troubles in public. Behind the scenes, they have been taking aim at someone else: the accounting standard-setters. Their rules, moan the banks, have forced them to report enormous losses, and it’s just not fair. These rules say they must value some assets at the price a third party would pay, not the price managers and regulators would like them to fetch.\n\nUnfortunately, banks’ lobbying now seems to be working. The details may be unknowable, but the independence of standard-setters, essential to the proper functioning of capital markets, is being compromised. And, unless banks carry toxic assets at prices that attract buyers, reviving the banking system will be difficult.\n\nAfter a bruising encounter with Congress, America’s Financial Accounting Standards Board (FASB) rushed through rule changes. These gave banks more freedom to use models to value illiquid assets and more flexibility in recognizing losses on long-term assets in their income statements. Bob Herz, the FASB’s chairman, cried out against those who “question our motives.” Yet bank shares rose and the changes enhance what one lobbying group politely calls “the use of judgment by management.”\n\nEuropean ministers instantly demanded that the International Accounting Standards Board (IASB) do likewise. The IASB says it does not want to act without overall planning, but the pressure to fold when it completes its reconstruction of rules later this year is strong. Charlie McCreevy, a European commissioner, warned the IASB that it did “not live in a political vacuum” but “in the real world” and that Europe could yet develop different rules.\n\nIt was banks that were on the wrong planet, with accounts that vastly overvalued assets. Today they argue that market prices overstate losses, because they largely reflect the temporary illiquidity of markets, not the likely extent of bad debts. The truth will not be known for years. But banks’ shares trade below their book value, suggesting that investors are skeptical. And dead markets partly reflect the paralysis of banks which will not sell assets for fear of booking losses, yet are reluctant to buy all those supposed bargains.\n\nTo get the system working again, losses must be recognized and dealt with. America’s new plan to buy up toxic assets will not work unless banks mark assets to levels which buyers find attractive. Successful markets require independent and even combative standard-setters. The FASB and IASB have been exactly that, cleaning up rules on stock options and pensions, for example, against hostility from special interests. But by giving in to critics now they are inviting pressure to make more concessions.",
+  "questions": [
+    {
+      "id": "21",
+      "question_text": "Bankers complained that they were forced to",
+      "options": [
+        "A. follow unfavorable asset evaluation rules.",
+        "B. collect payments from third parties.",
+        "C. cooperate with the price managers.",
+        "D. re-evaluate some of their assets."
+      ],
+      "correct_answer": "A",
+      "explanation": "文章第一段提到银行抱怨会计准则迫使他们报告巨大损失，这些规则要求他们按第三方愿意支付的价格而非管理层期望的价格来评估资产，这对应选项A。"
+    },
+    {
+      "id": "22",
+      "question_text": "According to the author, the rule changes of the FASB may result in",
+      "options": [
+        "A. the diminishing role of management.",
+        "B. the revival of the banking system.",
+        "C. the banks’ long-term asset losses.",
+        "D. the weakening of its independence."
+      ],
+      "correct_answer": "D",
+      "explanation": "第二段指出会计准则制定者的独立性正受到损害，而FASB的规则变化是银行游说的结果，这削弱了其独立性，对应选项D。"
+    },
+    {
+      "id": "23",
+      "question_text": "According to Paragraph 4, McCreevy objects to the IASB’s attempt to",
+      "options": [
+        "A. keep away from political influences.",
+        "B. evade the pressure from their peers.",
+        "C. act on their own in rule-setting.",
+        "D. take gradual measures in reform."
+      ],
+      "correct_answer": "C",
+      "explanation": "第四段中McCreevy警告IASB不要生活在政治真空中，暗示IASB试图独立制定规则，而McCreevy反对这一点，对应选项C。"
+    },
+    {
+      "id": "24",
+      "question_text": "The author thinks the banks were “on the wrong planet” in that they",
+      "options": [
+        "A. misinterpreted market price indicators.",
+        "B. exaggerated the real value of their assets.",
+        "C. neglected the likely existence of bad debts.",
+        "D. denied booking losses in their sale of assets."
+      ],
+      "correct_answer": "B",
+      "explanation": "第五段开头指出银行账目高估了资产价值，即夸大了资产真实价值，对应选项B。"
+    },
+    {
+      "id": "25",
+      "question_text": "The author’s attitude towards standard-setters is one of",
+      "options": [
+        "A. satisfaction.",
+        "B. skepticism.",
+        "C. objectiveness.",
+        "D. sympathy."
+      ],
+      "correct_answer": "D",
+      "explanation": "全文作者批评银行游说导致会计准则制定者妥协，并强调其独立性的重要性，表现出对会计准则制定者的同情，对应选项D。"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "year": "2018",
+  "type": "英语一",
+  "text_number": "Text 4",
+  "title": "The USPS's Financial Struggles and the Limits of Proposed Reforms",
+  "content": "The U.S. Postal Service (USPS) continues to bleed red ink. It reported a net loss of $5.6 billion for fiscal 2016, the 10th straight year its expenses have exceeded revenue. Meanwhile, it has more than $120 billion in unfunded liabilities, mostly for employee health and retirement costs. There are many reasons this formerly stable federal institution finds itself at the brink of bankruptcy. Fundamentally, the USPS is in a historic squeeze between technological change that has permanently decreased demand for its bread-and-butter product, first-class mail, and a regulatory structure that denies management the flexibility to adjust its operations to the new reality.\n\nAnd interest groups ranging from postal unions to greeting-card makers exert self-interested pressure on the USPS’s ultimate overseer – Congress – insisting that whatever else happens to the Postal Service, aspects of the status quo they depend on get protected. This is why repeated attempts at reform legislation have failed in recent years, leaving the Postal Service unable to pay its bills except by deferring vital modernization.\n\nNow comes word that everyone involved – Democrats, Republicans, the Postal Service, the unions and the system’s heaviest users – has finally agreed on a plan to fix the system. Legislation is moving through the House that would save USPS an estimated $28.6 billion over five years, which could help pay for new vehicles, among other survival measures. Most of the money would come from a penny-per-letter permanent rate increase and from shifting postal retirees into Medicare. The latter step would largely offset the financial burden of annually pre-funding retiree health care, thus addressing a long-standing complaint by the USPS and its unions.\n\nIf it clears the House, this measure would still have to get through the Senate – where someone is bound to point out that it amounts to the bare, bare minimum necessary to keep the Postal Service afloat, not comprehensive reform. There’s no change to collective bargaining at the USPS, a major omission considering that personnel accounts for 80 percent of the agency’s costs. Also missing is any discussion of eliminating Saturday letter delivery. That common-sense change enjoys wide public support and would save the USPS $2 billion per year. But postal special-interest groups seem to have killed it, at least in the House. The emerging consensus around the bill is a sign that legislators are getting frightened about a politically embarrassing short-term collapse at the USPS. It is not, however, a sign that they’re getting serious about transforming the postal system for the 21st century.",
+  "questions": [
+    {
+      "id": "21",
+      "question_text": "The financial problem with the USPS is caused partly by",
+      "options": [
+        "its unbalanced budget.",
+        "its rigid management.",
+        "the cost for technical upgrading.",
+        "the withdrawal of bank support."
+      ],
+      "correct_answer": "B",
+      "explanation": "文章第一段指出，USPS面临历史性挤压，一方面是技术变革永久减少了一类邮件的需求，另一方面是监管结构使管理层缺乏灵活性以适应新现实，这暗示了僵化的管理是问题的一部分。"
+    },
+    {
+      "id": "22",
+      "question_text": "According to Paragraph 2, the USPS fails to modernize itself due to",
+      "options": [
+        "the interference from interest groups.",
+        "the inadequate funding from Congress.",
+        "the shrinking demand for postal service.",
+        "the incompetence of postal unions."
+      ],
+      "correct_answer": "A",
+      "explanation": "第二段提到，从邮政工会到贺卡制造商等利益集团向国会施加压力，要求保护现状，这导致改革立法屡次失败，使USPS无法支付账单，只能推迟关键现代化，因此干扰来自利益集团。"
+    },
+    {
+      "id": "23",
+      "question_text": "The long-standing complaint by the USPS and its unions can be addressed by",
+      "options": [
+        "removing its burden of retiree health care.",
+        "making more investment in new vehicles.",
+        "adopting a new rate-increase mechanism.",
+        "attracting more first-class mail users."
+      ],
+      "correct_answer": "A",
+      "explanation": "第三段说明，通过将邮政退休人员转入Medicare，可以抵消年度预筹退休人员医疗保健的财务负担，从而解决USPS及其工会长期以来的抱怨。"
+    },
+    {
+      "id": "24",
+      "question_text": "In the last paragraph, the author seems to view legislators with",
+      "options": [
+        "respect.",
+        "tolerance.",
+        "discontent.",
+        "gratitude."
+      ],
+      "correct_answer": "C",
+      "explanation": "最后一段作者批评立法者只关注避免短期崩溃，而非进行彻底改革，如未改变集体谈判或取消周六投递，表现出对立法者的不满。"
+    },
+    {
+      "id": "25",
+      "question_text": "Which of the following would be the best title for the text?",
+      "options": [
+        "The USPS Starts to Miss Its Good Old Days.",
+        "The Postal Service: Keep Away from My Cheese.",
+        "The USPS: Chronic Illness Requires a Quick Cure.",
+        "The Postal Service Needs More Than a Band-Aid."
+      ],
+      "correct_answer": "D",
+      "explanation": "文章强调USPS的深层问题需要全面改革，而当前措施只是权宜之计，标题“邮政服务需要的不仅仅是创可贴”准确反映了这一主题。"
+    }
+  ]
+}

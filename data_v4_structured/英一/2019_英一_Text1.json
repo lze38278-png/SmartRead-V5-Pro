@@ -1,0 +1,69 @@
+{
+  "year": "2019",
+  "type": "英语一",
+  "text_number": "Text 1",
+  "title": "Combating Short-termism in Finance",
+  "content": "Financial regulators in Britain have imposed a rather unusual rule on the bosses of big banks. Starting next year, any guaranteed bonus of top executives could be delayed 10 years if their banks are under investigation for wrongdoing. The main purpose of this “clawback” rule is to hold bankers accountable for harmful risk-taking and to restore public trust in financial institutions. Yet officials also hope for a much larger benefit: more long-term decisionmaking, not only by banks but by all corporations, to build a stronger economy for future generations.\n“Short-termism” or the desire for quick profits, has worsened in publicly traded companies, says the Bank of England’s top economist, Andrew Haldane. He quotes a giant of classical economics, Alfred Marshall, in describing this financial impatience as acting like “children who pick the plums out of their pudding to eat them at once” rather than putting them aside to be eaten last.\nThe average time for holding a stock in both the United States and Britain, he notes, has dropped from seven years to seven months in recent decades. Transient investors, who demand high quarterly profits from companies, can hinder a firm’s efforts to invest in long-term research or to build up customer loyalty. This has been dubbed “quarterly capitalism.”\nIn addition, new digital technologies have allowed more rapid trading of equities, quicker use of information, and thus shorter attention spans in financial markets. “There seems to be a predominance of short-term thinking at the expense of long-term investing,” said Commissioner Daniel Gallagher of the US Securities and Exchange Commission in a speech this week.\nIn the US, the Sarbanes-Oxley Act of 2002 has pushed most public companies to defer performance bonuses for senior executives by about a year, slightly helping reduce “short-termism.” In its latest survey of CEO pay, The Wall Street Journal finds that “a substantial part” of executive pay is now tied to performance.\nMuch more could be done to encourage “long-termism,” such as changes in the tax code and quicker disclosure of stock acquisitions. In France, shareholders who hold onto a company investment for at least two years can sometimes earn more voting rights in a company.\nWithin companies, the right compensation design can provide incentives for executives to think beyond their own time at the company and on behalf of all stakeholders. Britain’s new rule is a reminder to bankers that society has an interest in their performance, not just for the short term but for the long term.",
+  "questions": [
+    {
+      "id": "21",
+      "question_text": "According to Paragraph 1, one motive in imposing the new rule is to",
+      "options": [
+        "A. enhance bankers’ sense of responsibility.",
+        "B. help corporations achieve larger profits.",
+        "C. build a new system of financial regulation.",
+        "D. guarantee the bonuses of top executives."
+      ],
+      "correct_answer": "A",
+      "explanation": "第一段明确指出新规的主要目的是让银行家对有害的风险承担负责（hold bankers accountable），并恢复公众对金融机构的信任，这与增强责任感直接相关。"
+    },
+    {
+      "id": "22",
+      "question_text": "Alfred Marshall is quoted to indicate",
+      "options": [
+        "A. the conditions for generating quick profits.",
+        "B. governments’ impatience in decision-making.",
+        "C. the solid structure of publicly traded companies.",
+        "D. “short-termism” in economic activities."
+      ],
+      "correct_answer": "D",
+      "explanation": "文中引用Alfred Marshall的比喻（像孩子立即吃掉布丁里的李子）是为了描述金融上的不耐烦，即“短期主义”（short-termism）在经济活动中的表现。"
+    },
+    {
+      "id": "23",
+      "question_text": "It is argued that the influence of transient investment on public companies can be",
+      "options": [
+        "A. indirect.",
+        "B. adverse.",
+        "C. minimal.",
+        "D. temporary."
+      ],
+      "correct_answer": "B",
+      "explanation": "文章指出，短期投资者要求高季度利润，会阻碍公司对长期研究或客户忠诚度的投资，这种影响被描述为负面的（adverse），即有害的。"
+    },
+    {
+      "id": "24",
+      "question_text": "The US and France examples are used to illustrate",
+      "options": [
+        "A. the obstacles to preventing “short-termism”.",
+        "B. the significance of long-term thinking.",
+        "C. the approaches to promoting “long-termism”.",
+        "D. the prevalence of short-term thinking."
+      ],
+      "correct_answer": "C",
+      "explanation": "美国和法国的例子（如延迟高管奖金、给予长期股东更多投票权）是文中提到的鼓励“长期主义”的具体措施，旨在说明促进长期思维的方法。"
+    },
+    {
+      "id": "25",
+      "question_text": "Which of the following would be the best title for the text?",
+      "options": [
+        "A. Failure of Quarterly Capitalism",
+        "B. Patience as a Corporate Virtue",
+        "C. Decisiveness Required of Top Executives",
+        "D. Frustration of Risk-taking Bankers"
+      ],
+      "correct_answer": "B",
+      "explanation": "全文围绕“短期主义”问题展开，讨论如何通过规则和激励措施培养长期思维，强调耐心（patience）作为企业美德的重要性，其他选项过于片面或偏离主题。"
+    }
+  ]
+}

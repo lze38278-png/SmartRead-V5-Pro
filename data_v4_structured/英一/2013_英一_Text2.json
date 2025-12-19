@@ -1,0 +1,69 @@
+{
+  "year": "2013",
+  "type": "英语一",
+  "text_number": "Text 2",
+  "title": "The Debate Over Online Behavioral Advertising and 'Do Not Track'",
+  "content": "An old saying has it that half of all advertising budgets are wasted – the trouble is, no one knows which half. In the internet age, at least in theory, this fraction can be much reduced. By watching what people search for, click on and say online, companies can aim “behavioural” ads at those most likely to buy. In the past couple of weeks a quarrel has illustrated the value to advertisers of such fine-grained information: Should advertisers assume that people are happy to be tracked and sent behavioural ads? Or should they have explicit permission? In December 2010 America’s Federal Trade Commission (FTC) proposed adding a “do not track” (DNT) option to internet browsers, so that users could tell advertisers that they did not want to be followed. Microsoft’s Internet Explorer and Apple’s Safari both offer DNT; Google’s Chrome is due to do so this year. In February the FTC and the Digital Advertising Alliance (DAA) agreed that the industry would get cracking on responding to DNT requests. On May 31st Microsoft set off the row. It said that Internet Explorer 10, the version due to appear with Windows 8, would have DNT as a default. Advertisers are horrified. Human nature being what it is, most people stick with default settings. Few switch DNT on now, but if tracking is off it will stay off. Bob Liodice, the chief executive of the Association of National Advertisers, says consumers will be worse off if the industry cannot collect information about their preferences. People will not get fewer ads, he says. “They’ll get less meaningful, less targeted ads.” It is not yet clear how advertisers will respond. Getting a DNT signal does not oblige anyone to stop tracking, although some companies have promised to do so. Unable to tell whether someone really objects to behavioural ads or whether they are sticking with Microsoft’s default, some may ignore a DNT signal and press on anyway. Also unclear is why Microsoft has gone it alone. After all, it has an ad business too, which it says will comply with DNT requests, though it is still working out how. If it is trying to upset Google, which relies almost wholly on advertising, it has chosen an indirect method: there is no guarantee that DNT by default will become the norm. DNT does not seem an obviously huge selling point for windows 8 – though the firm has compared some of its other products favourably with Google’s on that count before. Brendon Lynch, Microsoft’s chief privacy officer, blogged: “We believe consumers should have more control.” Could it really be that simple?",
+  "questions": [
+    {
+      "id": "21",
+      "question_text": "It is suggested in Paragraph 1 that “behavioural” ads help advertisers to",
+      "options": [
+        "A. provide better online services.",
+        "B. ease competition among themselves.",
+        "C. avoid complaints from consumers.",
+        "D. lower their operational costs."
+      ],
+      "correct_answer": "D",
+      "explanation": "第一段指出，传统广告预算有一半被浪费，而互联网时代通过行为广告可以“much reduced”这一浪费部分，即降低运营成本。"
+    },
+    {
+      "id": "22",
+      "question_text": "“the industry” (Line 5, Para.3) refers to",
+      "options": [
+        "A. internet browser developers.",
+        "B. digital information analysts.",
+        "C. e-commerce conductors.",
+        "D. online advertisers."
+      ],
+      "correct_answer": "D",
+      "explanation": "第三段提到FTC和DAA达成协议，行业将着手回应DNT请求。上下文讨论的是广告商对跟踪和广告的态度，因此“the industry”指在线广告商。"
+    },
+    {
+      "id": "23",
+      "question_text": "Bob Liodice holds that setting DNT as a default",
+      "options": [
+        "A. may cut the number of junk ads.",
+        "B. fails to affect the ad industry.",
+        "C. will not benefit consumers.",
+        "D. goes against human nature."
+      ],
+      "correct_answer": "C",
+      "explanation": "第五段中Bob Liodice表示，如果行业无法收集用户偏好信息，消费者情况会更糟，广告不会减少，而是变得“less meaningful, less targeted”，即对消费者无益。"
+    },
+    {
+      "id": "24",
+      "question_text": "Which of the following is true according to Paragraph 6?",
+      "options": [
+        "A. Advertisers are willing to implement DNT.",
+        "B. DNT may not serve its intended purpose.",
+        "C. DNT is losing its popularity among consumers.",
+        "D. Advertisers are obliged to offer behavioural ads."
+      ],
+      "correct_answer": "B",
+      "explanation": "第六段指出，收到DNT信号并不强制停止跟踪，一些公司可能忽略该信号继续跟踪，因此DNT可能无法达到其预期目的。"
+    },
+    {
+      "id": "25",
+      "question_text": "The author’s attitude towards what Brendon Lynch said in his blog is one of",
+      "options": [
+        "A. indulgence.",
+        "B. understanding.",
+        "C. appreciation.",
+        "D. skepticism."
+      ],
+      "correct_answer": "D",
+      "explanation": "最后一段引用Brendon Lynch的话后，作者反问“Could it really be that simple?”，表达了对微软声称“消费者应有更多控制”这一简单解释的怀疑态度。"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# 忽略 Streamlit 的机密文件（保护密码！）
+.streamlit/secrets.toml
+
+# 忽略 Python 缓存垃圾
+__pycache__/
+*.pyc
+
+# 忽略 Mac 系统垃圾（如果你队友用Mac）
+.DS_Store

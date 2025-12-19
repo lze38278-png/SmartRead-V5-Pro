@@ -1,0 +1,69 @@
+{
+  "year": "2014",
+  "type": "英语一",
+  "text_number": "Text 4",
+  "title": "Illiberal Education and \"The Heart of the Matter\"",
+  "content": "\"The Heart of the Matter,\" the just-released report by the American Academy of Arts and Sciences (AAAS), deserves praise for affirming the importance of the humanities and social sciences to the prosperity and security of liberal democracy in America. Regrettably, however, the report’s failure to address the true nature of the crisis facing liberal education may cause more harm than good.\nIn 2010, leading congressional Democrats and Republicans sent letters to the AAAS asking that it identify actions that could be taken by \"federal, state and local governments, universities, foundations, educators, individual benefactors and others\" to \"maintain national excellence in humanities and social scientific scholarship and education.\" In response, the American Academy formed the Commission on the Humanities and Social Sciences. Among the commission’s 51 members are top-tier-university presidents, scholars, lawyers, judges, and business executives, as well as prominent figures from diplomacy, filmmaking, music and journalism.\nThe goals identified in the report are generally admirable. Because representative government presupposes an informed citizenry, the report supports full literacy; stresses the study of history and government, particularly American history and American government; and encourages the use of new digital technologies. To encourage innovation and competition, the report calls for increased investment in research, the crafting of coherent curricula that improve students’ ability to solve problems and communicate effectively in the 21st century, increased funding for teachers and the encouragement of scholars to bring their learning to bear on the great challenges of the day. The report also advocates greater study of foreign languages, international affairs and the expansion of study abroad programs.\nUnfortunately, despite 21/2 years in the making, \"The Heart of the Matter\" never gets to the heart of the matter: the illiberal nature of liberal education at our leading colleges and universities. The commission ignores that for several decades America’s colleges and universities have produced graduates who don’t know the content and character of liberal education and are thus deprived of its benefits. Sadly, the spirit of inquiry once at home on campus has been replaced by the use of the humanities and social sciences as vehicles for publicizing \"progressive,\" or left-liberal propaganda.\nToday, professors routinely treat the progressive interpretation of history and progressive public policy as the proper subject of study while portraying conservative or classical liberal ideas – such as free markets and self-reliance – as falling outside the boundaries of routine, and sometimes legitimate, intellectual investigation.\nThe AAAS displays great enthusiasm for liberal education. Yet its report may well set back reform by obscuring the depth and breadth of the challenge that Congress asked it to illuminate.",
+  "questions": [
+    {
+      "id": "21",
+      "question_text": "According to Paragraph 1, what is the author's attitude toward the AAAS's report?",
+      "options": [
+        "A. Critical.",
+        "B. Appreciative.",
+        "C. Contemptuous.",
+        "D. Tolerant."
+      ],
+      "correct_answer": "A",
+      "explanation": "第一段指出报告值得赞扬，但转折词“Regrettably”后强调其未能解决核心问题，可能弊大于利，因此作者态度是批判性的。"
+    },
+    {
+      "id": "22",
+      "question_text": "Influential figures in the Congress required that the AAAS report on how to",
+      "options": [
+        "A. define the government's role in education.",
+        "B. safeguard individuals' rights to education.",
+        "C. retain people's interest in liberal education.",
+        "D. keep a leading position in liberal education."
+      ],
+      "correct_answer": "D",
+      "explanation": "第二段提到国会要求AAAS确定如何“maintain national excellence in humanities and social scientific scholarship and education”，即保持领先地位，对应选项D。"
+    },
+    {
+      "id": "23",
+      "question_text": "According to Paragraph 3, the report suggests",
+      "options": [
+        "A. an exclusive study of American history.",
+        "B. a greater emphasis on theoretical subjects.",
+        "C. the application of emerging technologies.",
+        "D. funding for the study of foreign languages."
+      ],
+      "correct_answer": "C",
+      "explanation": "第三段明确提到“encourages the use of new digital technologies”，即鼓励应用新兴技术，选项C正确。其他选项与原文细节不符。"
+    },
+    {
+      "id": "24",
+      "question_text": "The author implies in Paragraph 5 that professors are",
+      "options": [
+        "A. supportive of free markets.",
+        "B. conservative about public policy.",
+        "C. biased against classical liberal ideas.",
+        "D. cautious about intellectual investigation."
+      ],
+      "correct_answer": "C",
+      "explanation": "第五段指出教授们将进步观点视为正当研究主题，而将保守或古典自由思想（如自由市场）排除在常规研究之外，暗示他们对古典自由思想存在偏见。"
+    },
+    {
+      "id": "25",
+      "question_text": "Which of the following would be the best title for the text?",
+      "options": [
+        "A. Ways to Grasp \"The Heart of the Matter\"",
+        "B. Illiberal Education and \"The Heart of the Matter\"",
+        "C. The AAAS's Contribution to Liberal Education",
+        "D. Progressive Policy vs. Liberal Education"
+      ],
+      "correct_answer": "B",
+      "explanation": "文章核心批评报告未触及自由教育的非自由本质，选项B准确概括了这一主题。其他选项或片面或偏离重点。"
+    }
+  ]
+}

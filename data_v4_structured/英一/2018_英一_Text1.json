@@ -1,0 +1,69 @@
+{
+  "year": "2018",
+  "type": "英语一",
+  "text_number": "Text 1",
+  "title": "The Challenge of Automation for the Middle Class",
+  "content": "Among the annoying challenges facing the middle class is one that will probably go unmentioned in the next presidential campaign: What happens when the robots come for their jobs? Don’t dismiss that possibility entirely. About half of U.S. jobs are at high risk of being automated, according to a University of Oxford study, with the middle class disproportionately squeezed. Lower-income jobs like gardening or day care don’t appeal to robots. But many middle-class occupations – trucking, financial advice, software engineering – have aroused their interest, or soon will. The rich own the robots, so they will be fine. This isn’t to be alarmist. Optimists point out that technological upheaval has benefited workers in the past. The Industrial Revolution didn’t go so well for Luddites whose jobs were displaced by mechanized looms, but it eventually raised living standards and created more jobs than it destroyed. Likewise, automation should eventually boost productivity, stimulate demand by driving down prices, and free workers from hard, boring work. But in the medium term, middle-class workers may need a lot of help adjusting. The first step, as Erik Brynjolfsson and Andrew McAfee argue in The Second Machine Age, should be rethinking education and job training. Curriculums – from grammar school to college – should evolve to focus less on memorizing facts and more on creativity and complex communication. Vocational schools should do a better job of fostering problem-solving skills and helping students work alongside robots. Online education can supplement the traditional kind. It could make extra training and instruction affordable. Professionals trying to acquire new skills will be able to do so without going into debt. The challenge of coping with automation underlines the need for the U.S. to revive its fading business dynamism: Starting new companies must be made easier. In previous eras of drastic technological change, entrepreneurs smoothed the transition by dreaming up ways to combine labor and machines. The best uses of 3D printers and virtual reality haven’t been invented yet. The U.S. needs the new companies that will invent them. Finally, because automation threatens to widen the gap between capital income and labor income, taxes and the safety net will have to be rethought. Taxes on low-wage labor need to be cut, and wage subsidies such as the earned income tax credit should be expanded: This would boost incomes, encourage work, reward companies for job creation, and reduce inequality. Technology will improve society in ways big and small over the next few years, yet this will be little comfort to those who find their lives and careers upended by automation. Destroying the machines that are coming for our jobs would be nuts. But policies to help workers adapt will be indispensable.",
+  "questions": [
+    {
+      "id": "21",
+      "question_text": "Who will be most threatened by automation?",
+      "options": [
+        "A. Leading politicians.",
+        "B. Low-wage laborers.",
+        "C. Robot owners.",
+        "D. Middle-class workers."
+      ],
+      "correct_answer": "D",
+      "explanation": "文章第一段明确指出，中产阶级面临自动化威胁最大，因为约一半美国工作有被自动化高风险，且中产阶级受到不成比例的影响。"
+    },
+    {
+      "id": "22",
+      "question_text": "Which of the following best represents the author’s view?",
+      "options": [
+        "A. Worries about automation are in fact groundless.",
+        "B. Optimists’ opinions on new tech find little support.",
+        "C. Issues arising from automation need to be tackled.",
+        "D. Negative consequences of new tech can be avoided."
+      ],
+      "correct_answer": "C",
+      "explanation": "作者在文中承认自动化长期可能有益，但强调中短期需要帮助工人适应，并提出了教育、创业、税收等解决方案，表明问题需要被解决。"
+    },
+    {
+      "id": "23",
+      "question_text": "Education in the age of automation should put more emphasis on",
+      "options": [
+        "A. creative potential.",
+        "B. job-hunting skills.",
+        "C. individual needs.",
+        "D. cooperative spirit."
+      ],
+      "correct_answer": "A",
+      "explanation": "第四段提到，课程应更少关注记忆事实，更多关注创造力和复杂沟通，这直接对应创造性潜力。"
+    },
+    {
+      "id": "24",
+      "question_text": "The author suggests that tax policies be aimed at",
+      "options": [
+        "A. encouraging the development of automation.",
+        "B. increasing the return on capital investment.",
+        "C. easing the hostility between rich and poor.",
+        "D. preventing the income gap from widening."
+      ],
+      "correct_answer": "D",
+      "explanation": "最后一段指出，自动化可能扩大资本收入和劳动收入差距，因此税收和安全网需重新思考，措施如减税和扩大工资补贴旨在减少不平等，即防止收入差距扩大。"
+    },
+    {
+      "id": "25",
+      "question_text": "In this text, the author presents a problem with",
+      "options": [
+        "A. opposing views on it.",
+        "B. possible solutions to it.",
+        "C. its alarming impacts.",
+        "D. its major variations."
+      ],
+      "correct_answer": "B",
+      "explanation": "文章在提出自动化对中产阶级的威胁后，主要讨论了如何应对，包括教育改革、促进创业和调整税收政策等解决方案。"
+    }
+  ]
+}

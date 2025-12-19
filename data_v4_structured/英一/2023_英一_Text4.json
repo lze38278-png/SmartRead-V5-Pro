@@ -1,0 +1,69 @@
+{
+  "year": "2023",
+  "type": "英语一",
+  "text_number": "Text 4",
+  "title": "Citation Manipulation in Scientific Publishing",
+  "content": "Scientific papers are the recordkeepers of progress in research. Each year researchers publish millions of papers in more than 30,000 journals. The scientific community measures the quality of those papers in a number of ways, including the perceived quality of the journal (as reflected by the title’s impact factor) and the number of citations a specific paper accumulates. The careers of scientists and the reputation of their institutions depend on the number and prestige of the papers they produce, but even more so on the citations attracted by these papers.\nCitation cartels, where journals, authors, and institutions conspire to inflate citation numbers, have existed for a long time. In 2016, researchers developed an algorithm to recognize suspicious citation patterns, including groups of authors that disproportionately cite one another and groups of journals that cite each other frequently to increase the impact factors of their publications. Recently, another expression of this predatory behavior has emerged: so-called support service consultancies that provide language and other editorial support to individual authors and to journals sometimes advise contributors to add a number of citations to their articles.\nThe advent of electronic publishing and authors’ need to find outlets for their papers resulted in thousands of new journals. The birth of predatory journals wasn't far behind. These journals can act as milk cows where every single article in an issue may cite a specific paper or a series of papers. In some instances, there is absolutely no relationship between the content of the article and the citations. The peculiar part is that the journal that the editor is supposedly working for is not profiting at all—it is just providing citations to other journals. Such practices can lead an article to accrue more than 150 citations in the same year that it was published.\nHow insidious is this type of citation manipulation? In one example, an individual—acting as author, editor, and consultant—was able to use at least 15 journals as citation providers to articles published by five scientists at three universities. The problem is rampant in Scopus, a citation database, which includes a high number of the new “international” journals. In fact, a listing in Scopus seems to be a criterion to be targeted in this type of citation manipulation.\nScopus itself has all the data necessary to detect this malpractice. Red flags include a large number of citations to an article within the first year. And for authors who wish to steer clear of citation cartel activities: when an editor, a reviewer, or a support service asks you to add inappropriate references, do not oblige and do report the request to the journal.",
+  "questions": [
+    {
+      "id": "36",
+      "question_text": "According to Paragraph 1, the careers of scientists can be determined by",
+      "options": [
+        "[A] how many citations their works contain.",
+        "[B] how many times their papers are cited.",
+        "[C] the prestige of the people they work with.",
+        "[D] the status they have in scientific circles."
+      ],
+      "correct_answer": "B",
+      "explanation": "第一段明确指出科学家的职业生涯取决于他们论文的引用次数（citations attracted by these papers），选项B与此相符。选项A指的是论文中包含的引用数量，而非被引次数；C和D在文中未提及。"
+    },
+    {
+      "id": "37",
+      "question_text": "The support service consultancies tend to",
+      "options": [
+        "[A] recommend journals to their clients.",
+        "[B] list citation patterns for their clients.",
+        "[C] ask authors to include extra citations.",
+        "[D] advise contributors to cite each other."
+      ],
+      "correct_answer": "C",
+      "explanation": "第二段提到，支持服务咨询公司有时会建议作者在文章中添加引用（advise contributors to add a number of citations），选项C准确概括了这一行为。选项A和B在文中未提及；D指的是作者之间互相引用，但咨询公司是建议添加引用，不一定是互相引用。"
+    },
+    {
+      "id": "38",
+      "question_text": "The function of the “milk cow” journals is to",
+      "options": [
+        "[A] boost citation counts for certain authors.",
+        "[B] help scholars publish articles at low cost.",
+        "[C] instruct first-time contributors in citation.",
+        "[D] increase the readership of new journals."
+      ],
+      "correct_answer": "A",
+      "explanation": "第三段描述“奶牛”期刊的作用是每期文章都引用特定论文，以提高其引用次数（act as milk cows...cite a specific paper），选项A与此一致。B、C、D在文中均未提及。"
+    },
+    {
+      "id": "39",
+      "question_text": "What can be learned about Scopus from the last two paragraphs?",
+      "options": [
+        "[A] It fosters competition among citation providers.",
+        "[B] It has the capability to identify suspicious citations.",
+        "[C] It hinders the growth of “international” journals.",
+        "[D] It is established to prevent citation manipulation."
+      ],
+      "correct_answer": "B",
+      "explanation": "最后两段指出Scopus拥有检测不当引用行为所需的所有数据（has all the data necessary to detect this malpractice），选项B正确。A和C在文中未提及；D错误，因为Scopus是一个引文数据库，其设立目的并非防止引用操纵。"
+    },
+    {
+      "id": "40",
+      "question_text": "What should an author do to deal with citation manipulators?",
+      "options": [
+        "[A] Take legal action.",
+        "[B] Demand an apology.",
+        "[C] Seek professional advice.",
+        "[D] Reveal their misconduct."
+      ],
+      "correct_answer": "D",
+      "explanation": "文章最后建议作者不要答应添加不适当引用的要求，并应向期刊报告（do not oblige and do report the request），选项D“揭露其不当行为”符合此意。A、B、C在文中均未提及。"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "year": "2023",
+  "type": "英语一",
+  "text_number": "Text 1",
+  "title": "Debating Climate Change Education in Texas Schools",
+  "content": "The weather in Texas may have cooled since the recent extreme heat, but the temperature will be high at the State Board of Education meeting in Austin this month as officials debate how climate change is taught in Texas schools. Pat Hardy, who sympathises with the views of the energy sector, is resisting proposed changes to science standards for pre-teen pupils. “There are as many scientists working against all the panic of global climate change as there are those who are pushing it,” she claims. “Texas is an energy state and we need to recognise that. You need to remember where your bread is buttered.” Most scientists and experts sharply dispute Hardy’s views. Board members like her “casually dismiss the career work of scholars and scientists as just another misguided opinion,” says Dan Quinn, senior communications strategist at the Texas Freedom Network, a non-profit group that monitors public education. Such debates reflect fierce discussions across the US, as researchers, policymakers, teachers and students step up demands for a greater focus on teaching about the facts of climate change in schools. A study last year by the National Center for Science Education, a non-profit group of scientists and teachers, looking at how state public schools across the country address climate change in science classes, gave barely half of US states a grade B+ or higher. Among the 10 worst performers were some of the most populous states, including Texas, which was given the lowest grade (F) and has a disproportionate influence because its textbooks are widely sold elsewhere. Glenn Branch, the centre’s deputy director, cautions that setting state-level science standards is only one limited benchmark in a country that decentralises decisions to local school boards. Even if a state is considered a high performer in its science standards, “that does not mean it will be taught”, he says. Another issue is that while climate change is well integrated into some subjects and at some ages—such as earth and space sciences in high schools—it is not as well represented in curricula for younger children and in subjects that are more widely taught, such as biology and chemistry. It is also less prominent in many social studies courses. Branch points out that, even if a growing number of official guidelines and textbooks reflect scientific consensus on climate change, unofficial educational materials that convey more slanted perspectives are being distributed to teachers. They include materials sponsored by energy industry associations.",
+  "questions": [
+    {
+      "id": "21",
+      "question_text": "In Paragraph 1, the weather in Texas is mentioned to",
+      "options": [
+        "A. forecast a policy shift in Texas schools.",
+        "B. stress the consequences of climate change.",
+        "C. indicate the atmosphere at the board meeting.",
+        "D. draw the public’s attention to energy shortages."
+      ],
+      "correct_answer": "C",
+      "explanation": "第一段提到德克萨斯州的天气，是用天气的“高温”来比喻即将举行的教育委员会会议上的紧张气氛，而不是字面意义上的天气或气候变化后果。"
+    },
+    {
+      "id": "22",
+      "question_text": "What does Quinn think of Hardy?",
+      "options": [
+        "A. She exaggerates the existing panic.",
+        "B. She denies the value of scientific work.",
+        "C. She shows no concern for pre-teens.",
+        "D. She expresses self-contradictory views."
+      ],
+      "correct_answer": "B",
+      "explanation": "Quinn批评Hardy等委员会成员“随意地将学者和科学家的职业生涯工作视为另一种误导性观点”，这直接表明他认为Hardy否认科学工作的价值。"
+    },
+    {
+      "id": "23",
+      "question_text": "The study mentioned in Paragraph 5 shows that",
+      "options": [
+        "A. climate education is insufficient at state public schools.",
+        "B. policymakers have little drive for science education.",
+        "C. Texas is reluctant to rewrite its science textbooks.",
+        "D. environmental teaching in some states lacks supervision."
+      ],
+      "correct_answer": "A",
+      "explanation": "第五段的研究显示，全国只有不到一半的州在气候变化教育方面获得B+或更高分数，德克萨斯州甚至得了F，这直接说明州公立学校的气候教育不足。"
+    },
+    {
+      "id": "24",
+      "question_text": "According to Branch, state-level science standards in the US",
+      "options": [
+        "A. call for regular revision.",
+        "B. require urgent application.",
+        "C. have limited influence.",
+        "D. cater to local needs."
+      ],
+      "correct_answer": "C",
+      "explanation": "Branch指出，设定州级科学标准只是一个有限的基准，因为决策权分散到地方学校董事会，即使标准高也不一定被教授，因此其影响力有限。"
+    },
+    {
+      "id": "25",
+      "question_text": "It is implied in the last paragraph that climate change teaching in some schools",
+      "options": [
+        "A. agrees to major public demands.",
+        "B. reflects teachers’ personal bias.",
+        "C. may misrepresent the energy sector.",
+        "D. can be swayed by external forces."
+      ],
+      "correct_answer": "D",
+      "explanation": "最后一段提到，尽管官方材料反映科学共识，但带有偏见（如能源行业协会赞助）的非官方材料也在分发给教师，这暗示气候变化教学可能受到外部力量的影响。"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "year": "2013",
+  "type": "英语一",
+  "text_number": "Text 3",
+  "title": "Our Future: A Long-Term Perspective",
+  "content": "Up until a few decades ago, our visions of the future were largely – though by no means uniformly – glowingly positive. Science and technology would cure all the ills of humanity, leading to lives of fulfilment and opportunity for all. Now utopia has grown unfashionable, as we have gained a deeper appreciation of the range of threats facing us, from asteroid strike to epidemic flu and to climate change. You might even be tempted to assume that humanity has little future to look forward to. But such gloominess is misplaced. The fossil record shows that many species have endured for millions of years – so why shouldn’t we? Take a broader look at our species’ place in the universe, and it becomes clear that we have an excellent chance of surviving for tens, if not hundreds, of thousands of years. Look up Homo sapiens in the “Red List” of threatened species of the International Union for the Conservation of Nature (IUCN) and you will read: “Listed as Least Concern as the species is very widely distributed, adaptable, currently increasing, and there are no major threats resulting in an overall population decline.” So what does our deep future hold? A growing number of researchers and organisations are now thinking seriously about that question. For example, the Long Now Foundation has as its flagship project a mechanical clock that is designed to still be marking time thousands of years hence. Perhaps willfully, it may be easier to think about such lengthy timescales than about the more immediate future. The potential evolution of today’s technology, and its social consequences, is dazzlingly complicated, and it’s perhaps best left to science fiction writers and futurologists to explore the many possibilities we can envisage. That’s one reason why we have launched Arc, a new publication dedicated to the near future. But take a longer view and there is a surprising amount that we can say with considerable assurance. As so often, the past holds the key to the future: we have now identified enough of the long-term patterns shaping the history of the planet, and our species, to make evidence-based forecasts about the situations in which our descendants will find themselves. This long perspective makes the pessimistic view of our prospects seem more likely to be a passing fad. To be sure, the future is not all rosy. But we are now knowledgeable enough to reduce many of the risks that threatened the existence of earlier humans, and to improve the lot of those to come.",
+  "questions": [
+    {
+      "id": "21",
+      "question_text": "Our vision of the future used to be inspired by",
+      "options": [
+        "A. our desire for lives of fulfillment.",
+        "B. our faith in science and technology.",
+        "C. our awareness of potential risks.",
+        "D. our belief in equal opportunity."
+      ],
+      "correct_answer": "B",
+      "explanation": "文章第一段明确指出，几十年前我们对未来的展望是积极乐观的，因为科学技术会治愈人类所有疾病，带来充满成就感和机会的生活。这体现了对科学技术的信仰。"
+    },
+    {
+      "id": "22",
+      "question_text": "The IUCN’s “Red List” suggests that human beings are",
+      "options": [
+        "A. a sustained species.",
+        "B. the world’s dominant power.",
+        "C. a threat to the environment.",
+        "D. a misplaced race."
+      ],
+      "correct_answer": "A",
+      "explanation": "文章第三段引用IUCN红色名录，指出智人被列为“无危”，因为该物种分布广泛、适应性强、数量在增长，且没有导致整体数量下降的主要威胁。这支持了人类是一个持续存在的物种的观点。"
+    },
+    {
+      "id": "23",
+      "question_text": "Which of the following is true according to Paragraph 5?",
+      "options": [
+        "A. The interest in science fiction is on the rise.",
+        "B. Arc helps limit the scope of futurological studies.",
+        "C. Technology offers solutions to social problems.",
+        "D. Our immediate future is hard to conceive."
+      ],
+      "correct_answer": "D",
+      "explanation": "第五段提到，思考遥远的未来可能比思考近期未来更容易，因为当今技术潜在的演变及其社会后果极其复杂，最好留给科幻作家和未来学家去探索。这暗示近期未来难以构想。"
+    },
+    {
+      "id": "24",
+      "question_text": "To ensure the future of mankind, it is crucial to",
+      "options": [
+        "A. adopt an optimistic view of the world.",
+        "B. draw on our experience from the past.",
+        "C. explore our planet’s abundant resources.",
+        "D. curb our ambition to reshape history."
+      ],
+      "correct_answer": "B",
+      "explanation": "文章第六段明确指出，过去是未来的关键：我们已经识别出足够多的塑造地球和人类历史的长期模式，可以基于证据预测后代将面临的处境。因此，借鉴过去经验对确保人类未来至关重要。"
+    },
+    {
+      "id": "25",
+      "question_text": "Which of the following would be the best title for the text?",
+      "options": [
+        "A. The Ever-bright Prospects of Mankind.",
+        "B. Science, Technology and Humanity.",
+        "C. Evolution of the Human Species.",
+        "D. Uncertainty about Our Future."
+      ],
+      "correct_answer": "A",
+      "explanation": "全文通过反驳悲观论调，引用科学证据（如化石记录、IUCN名录），并强调从长远视角基于过去模式进行预测，最终得出结论：悲观观点可能只是短暂潮流，人类未来前景总体是光明的。标题A最准确地概括了这一核心论点。"
+    }
+  ]
+}

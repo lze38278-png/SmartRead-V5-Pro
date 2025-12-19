@@ -1,0 +1,69 @@
+{
+  "year": "2024",
+  "type": "英语一",
+  "text_number": "Text 2",
+  "title": "Learning Parenting from Hunter-Gatherers",
+  "content": "Parenting tips obtained from hunter-gatherers in Africa may be the key to bringing up more contented children, researchers have suggested. The idea is based on studies of communities such as the Kung of Botswana, where each child is cared for by many adults. Kung children as young as four will help to look after younger ones and 'baby-wearing', in which infants are carried in slings, is considered the norm. According to Dr Nikhil Chaudhary, an evolutionary anthropologist at Cambridge University, these practices, known as alloparenting, could lead to less anxiety for children and parents. Dr Annie Swanepoel, a child psychiatrist, believes that there are ways to incorporate them into western life. In Germany, one scheme has paired an old people's home with a nursery. The residents help to look after the children, an arrangement akin to alloparenting. Another measure could be encouraging friendships between children in different school years, to mirror the unsupervised mixed-age playgroups in hunter-gatherer communities. In a paper published in the Journal of Child Psychology and Psychiatry, researchers said that the western nuclear family was a recent invention which broke with evolutionary history. This abrupt shift to an 'intensive mothering narrative', which suggests that mothers should manage childcare alone, was likely to have been harmful. 'Such narratives can lead to maternal exhaustion and have dangerous consequences,' they wrote. By contrast, in hunter-gatherer societies adults other than the parents can provide almost half of a child's care. One previous study looked at the Efé people of the Democratic Republic of Congo. It found that infants had an average of 14 alloparents a day by the time they were 18 weeks old, and were passed between caregivers eight times an hour. Chaudhary said that parents now have less childcare support from family and social networks than during most of humans' evolutionary history, but introducing additional caregivers could reduce stress and maternal depression, which could have a 'knock-on' benefit to a child's wellbeing. An infant born to a hunter-gatherer society could have more than ten caregivers-this contrasts starkly to nursery settings in the UK where regulations call for a ratio of one carer to four children aged two to three. While hunter-gatherer children learnt from observation and imitation in mixed-age playgroups, researchers said that western 'instructive teaching', where pupils are asked to sit still, may contribute to conditions such as attention deficit hyperactivity disorder. Chaudhary said that Britain should explore the possibility that older siblings helping their parents 'might also enhance their own social development.'",
+  "questions": [
+    {
+      "id": "26",
+      "question_text": "According to the first two paragraphs, alloparenting refers to the practice of",
+      "options": [
+        "A. sharing childcare among community members.",
+        "B. assigning babies to specific adult caregivers.",
+        "C. teaching parenting skills to older children.",
+        "D. carrying infants around by their parents."
+      ],
+      "correct_answer": "A",
+      "explanation": "根据第一、二段，alloparenting被描述为社区成员共同照顾孩子的做法，如Kung部落中每个孩子由多个成人照顾，四岁孩子帮助照顾更小的孩子等，这体现了社区成员共享育儿责任。"
+    },
+    {
+      "id": "27",
+      "question_text": "The scheme in Germany is mentioned to illustrate",
+      "options": [
+        "A. an attempt to facilitate intergenerational communication.",
+        "B. an approach to integrating alloparenting into western society.",
+        "C. the conventional parenting style in western culture.",
+        "D. the differences between western and African ways of living."
+      ],
+      "correct_answer": "B",
+      "explanation": "德国方案将养老院与托儿所配对，居民帮助照顾孩子，这类似于alloparenting。文中提到这是将alloparenting融入西方生活的一种方式，因此用于说明如何将这种育儿方式整合到西方社会。"
+    },
+    {
+      "id": "28",
+      "question_text": "According to Paragraph 4, the 'intensive mothering narrative'",
+      "options": [
+        "A. alleviates parenting pressure.",
+        "B. consolidates family relationships.",
+        "C. results in the child-centered family.",
+        "D. departs from the course of evolution."
+      ],
+      "correct_answer": "D",
+      "explanation": "第四段指出，西方核心家庭是近期发明，打破了进化历史，而'密集母亲叙事'（母亲独自承担育儿）是这种突然转变的一部分，因此它偏离了进化历程。"
+    },
+    {
+      "id": "29",
+      "question_text": "According to Paragraph 6, what can we learn about the nurseries in the UK?",
+      "options": [
+        "A. They tend to fall short of official requirements.",
+        "B. They have difficulty finding enough caregivers.",
+        "C. They ought to improve their carer-to-child ratio.",
+        "D. They should try to prevent parental depression."
+      ],
+      "correct_answer": "C",
+      "explanation": "第六段对比了狩猎采集社会（一个婴儿有超过10个照顾者）和英国托儿所（规定比例为1个照顾者对4个2-3岁孩子），暗示英国托儿所的照顾者与儿童比例需要改进，以更接近alloparenting模式。"
+    },
+    {
+      "id": "30",
+      "question_text": "Which of the following would be the best title for the text?",
+      "options": [
+        "A. Instructive teaching: a dilemma for anxious parents",
+        "B. For a happier family, learn from the hunter-gatherers",
+        "C. Mixed-age playgroup, a better choice for lonely children",
+        "D. Tracing the history of parenting: from Africa to Europe"
+      ],
+      "correct_answer": "B",
+      "explanation": "文章主要讨论从狩猎采集者学习育儿技巧（如alloparenting）可以带来更快乐的孩子和家庭，并通过德国方案等例子说明如何将其融入西方社会，因此B选项最准确地概括了全文主旨。"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "year": "2023",
+  "type": "英语一",
+  "text_number": "Text 3",
+  "title": "The Stand-off Between Waterstones and Penguin Random House",
+  "content": "If you’re heading for your nearest branch of Waterstones, the biggest book retailer in the UK, in search of the Duchess of Sussex’s new children’s book The Bench, you might have to be prepared to hunt around a bit; the same may be true of The President’s Daughter, the new thriller by Bill Clinton and James Patterson. Both of these books are published next week by Penguin Random House (PRH), a company currently involved in a stand-off with Waterstones.\nThe problem began late last year, when PRH confirmed that it had introduced a credit limit with Waterstones “at a very significant level”. The trade magazine The Bookseller reported that Waterstones branch managers were being told to remove PRH books from prominent areas such as tables, display spaces and windows, and were “quietly retiring them to their relevant sections”.\nPRH declined to comment on the issue, but a spokesperson for Waterstones told me: “Waterstones are currently operating with reduced credit terms from PRH, the only publisher in the UK to place any limitations on our ability to trade. We are not boycotting PRH titles but we are doing our utmost to ensure that availability for customers remains good despite the lower overall levels of stock. We are hopeful with our shops now open again that normality will return and that we will be allowed to buy appropriately. Certainly, our shops are exceptionally busy. The sales for our May Books of the Month surpassed any month since 2018.”\nIn the meantime, PRH authors have been the losers. Big-name PRH authors may suffer a bit, but it’s those mid-list authors, who normally rely on Waterstones staff’s passion for promoting books by lesser-known writers, who will be praying for an end to the dispute.\nIt comes at a time when authors are already worried about the consequences of the proposed merger between PRH and another big publisher, Simon & Schuster—the reduction in the number of unaligned UK publishers is likely to lead to fewer bidding wars, lower advances, and more conformity in terms of what is published.\n“This is all part of a wider change towards concentration of power,” says literary agent Andrew Lownie. “The publishing industry talks about diversity in terms of authors and staff but it also needs a plurality of ways of delivering intellectual contact, choice and different voices. After all, many of the most interesting books in recent years have come from small publishers.”\nWe shall see whether that plurality is a casualty of the current need among publishers to be big enough to take on all-comers.",
+  "questions": [
+    {
+      "id": "31",
+      "question_text": "The author mentions two books in Paragraph 1 to present",
+      "options": [
+        "an ongoing conflict.",
+        "an intellectual concept.",
+        "a prevailing sentiment.",
+        "a literary phenomenon."
+      ],
+      "correct_answer": "A",
+      "explanation": "第一段提到两本书是为了引出Penguin Random House与Waterstones之间的冲突，即正在进行的商业争端。"
+    },
+    {
+      "id": "32",
+      "question_text": "Why did Waterstones shops retire PRH books to their relevant sections?",
+      "options": [
+        "To make them easily noticeable.",
+        "To comply with PRH’s requirement.",
+        "To respond to PRH’s business move.",
+        "To arrange them in a systematic way."
+      ],
+      "correct_answer": "C",
+      "explanation": "根据第二段，Waterstones将PRH书籍移出显眼位置是对PRH实施信用限制的商业行为的回应。"
+    },
+    {
+      "id": "33",
+      "question_text": "What message does the spokesperson for Waterstones seem to convey?",
+      "options": [
+        "Their customers remain loyal.",
+        "The credit limit will be removed.",
+        "Their stock is underestimated.",
+        "The book市场 is rather slack."
+      ],
+      "correct_answer": "A",
+      "explanation": "Waterstones发言人提到店铺异常繁忙，五月月度图书销量创2018年以来新高，暗示顾客忠诚度依然很高。"
+    },
+    {
+      "id": "34",
+      "question_text": "What can be one consequence of the current dispute?",
+      "options": [
+        "Sales of books by mid-list PRH writers fall off considerably.",
+        "Lesser-known PRH writers become the target of criticism.",
+        "Waterstones staff hesitate to promote big-name authors’ books.",
+        "Waterstones branches suffer a severe reduction in revenue."
+      ],
+      "correct_answer": "A",
+      "explanation": "第四段指出，中等知名度的PRH作者依赖Waterstones员工推广，争端可能导致他们的书籍销量显著下降。"
+    },
+    {
+      "id": "35",
+      "question_text": "Which of the following statements best represents Lownie’s view?",
+      "options": [
+        "Small publishers ought to stick together.",
+        "Big publishers will lose their dominance.",
+        "The publishing industry is having a hard time.",
+        "The merger of publishers is a worrying trend."
+      ],
+      "correct_answer": "D",
+      "explanation": "Lownie认为出版业权力集中是更广泛的变化，合并趋势令人担忧，因为它可能损害多样性和不同声音的表达。"
+    }
+  ]
+}

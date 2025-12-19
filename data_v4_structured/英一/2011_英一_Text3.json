@@ -1,0 +1,69 @@
+{
+  "year": "2011",
+  "type": "英语一",
+  "text_number": "Text 3",
+  "title": "Beyond Paid Media: The Evolution of Marketing Channels",
+  "content": "The rough guide to marketing success used to be that you got what you paid for. No longer. While traditional “paid” media – such as television commercials and print advertisements – still play a major role, companies today can exploit many alternative forms of media. Consumers passionate about a product may create “earned” media by willingly promoting it to friends, and a company may leverage “owned” media by sending e-mail alerts about products and sales to customers registered with its Web site. The way consumers now approach the process of making purchase decisions means that marketing’s impact stems from a broad range of factors beyond conventional paid media.\nPaid and owned media are controlled by marketers promoting their own products. For earned media, such marketers act as the initiator for users’ responses. But in some cases, one marketer’s owned media become another marketer’s paid media – for instance, when an e-commerce retailer sells ad space on its Web site. We define such sold media as owned media whose traffic is so strong that other organizations place their content or e-commerce engines within that environment. This trend, which we believe is still in its infancy, effectively began with retailers and travel providers such as airlines and hotels and will no doubt go further. Johnson & Johnson, for example, has created BabyCenter, a stand-alone media property that promotes complementary and even competitive products. Besides generating income, the presence of other marketers makes the site seem objective, gives companies opportunities to learn valuable information about the appeal of other companies’ marketing, and may help expand user traffic for all companies concerned.\nThe same dramatic technological changes that have provided marketers with more (and more diverse) communications choices have also increased the risk that passionate consumers will voice their opinions in quicker, more visible, and much more damaging ways. Such hijacked media are the opposite of earned media: an asset or campaign becomes hostage to consumers, other stakeholders, or activists who make negative allegations about a brand or product. Members of social networks, for instance, are learning that they can hijack media to apply pressure on the businesses that originally created them.\nIf that happens, passionate consumers would try to persuade others to boycott products, putting the reputation of the target company at risk. In such a case, the company’s response may not be sufficiently quick or thoughtful, and the learning curve has been steep. Toyota Motor, for example, alleviated some of the damage from its recall crisis earlier this year with a relatively quick and well-orchestrated social-media response campaign, which included efforts to engage with consumers directly on sites such as Twitter and the social-news site Digg.",
+  "questions": [
+    {
+      "id": "21",
+      "question_text": "Consumers may create “earned” media when they are",
+      "options": [
+        "A. obsessed with online shopping at certain Web sites.",
+        "B. inspired by product-promoting e-mails sent to them.",
+        "C. eager to help their friends promote quality products.",
+        "D. enthusiastic about recommending their favorite products."
+      ],
+      "correct_answer": "D",
+      "explanation": "文章第一段明确指出，消费者对某产品充满热情时，会自愿向朋友推荐，从而创造“earned” media。选项D“热衷于推荐他们最喜欢的产品”与此描述一致。"
+    },
+    {
+      "id": "22",
+      "question_text": "According to Paragraph 2, sold media feature",
+      "options": [
+        "A. a safe business environment.",
+        "B. random competition.",
+        "C. strong user traffic.",
+        "D. flexibility in organization."
+      ],
+      "correct_answer": "C",
+      "explanation": "第二段将“sold media”定义为自有媒体，其流量非常强大，以至于其他组织将其内容或电子商务引擎置于该环境中。因此，其特点是强大的用户流量，选项C正确。"
+    },
+    {
+      "id": "23",
+      "question_text": "The author indicates in Paragraph 3 that earned media",
+      "options": [
+        "A. invite constant conflicts with passionate consumers.",
+        "B. can be used to produce negative effects in marketing.",
+        "C. may be responsible for fiercer competition.",
+        "D. deserve all the negative comments about them."
+      ],
+      "correct_answer": "B",
+      "explanation": "第三段提到，技术变革增加了风险，热情的消费者会以更快、更可见、更具破坏性的方式表达意见，形成“hijacked media”，这是“earned media”的对立面。这表明earned media可能被用来产生负面营销效果，选项B正确。"
+    },
+    {
+      "id": "24",
+      "question_text": "Toyota Motor’s experience is cited as an example of",
+      "options": [
+        "A. responding effectively to hijacked media.",
+        "B. persuading customers into boycotting products.",
+        "C. cooperating with supportive consumers.",
+        "D. taking advantage of hijacked media."
+      ],
+      "correct_answer": "A",
+      "explanation": "文章最后一段以丰田汽车为例，说明其通过快速、精心策划的社交媒体回应活动，减轻了召回危机造成的损害。这展示了如何有效应对被劫持媒体（hijacked media），选项A正确。"
+    },
+    {
+      "id": "25",
+      "question_text": "Which of the following is the text mainly about?",
+      "options": [
+        "A. Alternatives to conventional paid media.",
+        "B. Conflict between hijacked and earned media.",
+        "C. Dominance of hijacked media.",
+        "D. Popularity of owned media."
+      ],
+      "correct_answer": "A",
+      "explanation": "文章主要讨论了除传统付费媒体外的多种替代媒体形式，如自有媒体、赢得媒体、售出媒体和被劫持媒体，并分析了它们的特点和影响。因此，主题是传统付费媒体的替代品，选项A正确。"
+    }
+  ]
+}
